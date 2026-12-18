@@ -123,6 +123,9 @@ textarea::placeholder,input::placeholder{color:#637775}
 .saved-note p{white-space:pre-wrap;overflow-wrap:anywhere;font-size:1rem;line-height:1.52}
 .delete-note .icon{width:1rem}
 .transcript{margin-bottom:1.15rem}
+.reading-note{line-height:1.55;padding:.9rem 1.25rem;border-top:1px solid var(--line);font-size:.95rem}
+.reading-note summary{color:var(--deep);cursor:pointer;font-weight:650}
+.reading-note p{margin:.6rem 0 .2rem}
 .search-row{border-bottom:1px solid var(--line);gap:.8rem;justify-content:space-between;padding:.75rem 1rem}
 .search-row label{gap:.55rem;flex:1;color:var(--sub);min-width:0}
 .search-row input{background:transparent;border:0;padding:.35rem .1rem;min-width:0;width:100%;color:var(--ink)}

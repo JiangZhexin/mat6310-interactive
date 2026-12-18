@@ -300,6 +300,8 @@ function loadChapter(i, start = 0, autoplay = false) {
   $('video-problem').hidden = true;
   $('chapter-label').textContent = 'Chapter '+two(i+1)+' / '+two(chapters.length);
   $('current-title').textContent = chapter.title;
+  $('field-note').hidden = i !== 1;
+  $('height-note').hidden = i !== 3;
   $('search').value = '';
   focusedCue = -1;
   follow = true;
@@ -344,7 +346,7 @@ player.addEventListener('loadedmetadata', () => {
   pending = null;
   if (start > .05) player.currentTime = Math.min(start, player.duration - .01);
   const unfinished = chapter.questions.find(q => state.pending === q.id && unresolved(q));
-  if (unfinished) present(unfinished,{manual:false,resume:true,target:null});
+  if (unfinished && !$('lab-dialog').open) present(unfinished,{manual:false,resume:true,target:null});
   else {
     schedule();
     syncCue();
@@ -749,4 +751,15 @@ $('activity-count').textContent = '~'+activityTotal+' min of activities';
 $('classroom').hidden = false;
 buildChapters();
 loadChapter(index,resumeAt(chapter));
+// Direct faculty preview. Keep the viewer's original position and answers intact.
+function previewTorus() {
+  if (location.hash !== '#torus' || activeQuiz || $('records').open || $('lab-dialog').open) return;
+  const q = questions.find(item => item.id === 'q5');
+  if (q && canExplore(q)) {
+    setTab('practice');
+    openLab(q);
+  }
+}
+window.addEventListener('hashchange',previewTorus);
+previewTorus();
 })();
