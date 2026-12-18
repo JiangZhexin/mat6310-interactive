@@ -1,0 +1,152 @@
+WEBVTT
+
+00:00:04.100 --> 00:00:06.884
+Take a step back and look at our three
+experiments.
+
+00:00:07.303 --> 00:00:10.328
+At each point of the sphere we chose a
+tangent vector.
+
+00:00:10.740 --> 00:00:14.703
+The question was whether a continuous
+choice could avoid the zero vector
+
+00:00:14.718 --> 00:00:19.107
+everywhere. At each point of the closed
+disk we chose a destination in that
+
+00:00:19.121 --> 00:00:23.482
+disk. We asked whether a continuous choice
+could move every point.
+
+00:00:23.894 --> 00:00:26.110
+On the torus we assigned a real number,
+
+00:00:26.252 --> 00:00:30.058
+the height. We watched how the region
+below a given height changed.
+
+00:00:30.470 --> 00:00:34.945
+Before reaching for a theorem, try asking
+this very ordinary question.
+
+00:00:35.357 --> 00:00:38.056
+What kind of object is being assigned to
+each point?
+
+00:00:39.200 --> 00:00:41.458
+Let us try that question on a fresh
+picture.
+
+00:00:41.877 --> 00:00:43.766
+Take a sphere centered at the origin.
+
+00:00:44.178 --> 00:00:47.275
+Pick a point, draw a straight line through
+the center,
+
+00:00:47.545 --> 00:00:50.215
+and mark where the line comes out on the
+other side.
+
+00:00:50.627 --> 00:00:53.284
+Assign that opposite point to the one you
+chose.
+
+00:00:53.696 --> 00:00:56.764
+This gives a continuous map from the
+sphere to itself.
+
+00:00:57.176 --> 00:00:59.945
+Take a moment to decide whether it has a
+fixed point.
+
+00:01:00.357 --> 00:01:04.391
+Then look back at the hairy ball theorem
+and the fixed point theorem for a
+
+00:01:04.406 --> 00:01:07.460
+closed ball. Does your answer contradict
+either of them?
+
+00:01:07.872 --> 00:01:11.110
+Which hypothesis or object matters in each
+case?
+
+00:01:16.667 --> 00:01:19.380
+Every point lands at the other end of a
+diameter,
+
+00:01:19.778 --> 00:01:21.312
+so there is no fixed point.
+
+00:01:21.730 --> 00:01:24.387
+For the fixed point theorem, check the
+domain.
+
+00:01:24.798 --> 00:01:27.000
+We used only the surface of the sphere.
+
+00:01:27.412 --> 00:01:31.233
+The theorem concerns a closed ball,
+including its interior.
+
+00:01:31.645 --> 00:01:35.636
+If we extend the same rule of sending a
+position to its negative throughout
+
+00:01:35.651 --> 00:01:37.582
+the ball, the center stays put.
+
+00:01:37.994 --> 00:01:39.827
+And what about the hairy ball theorem?
+
+00:01:40.239 --> 00:01:42.412
+An opposite point is a destination.
+
+00:01:42.824 --> 00:01:45.963
+Even if you draw the displacement arrow to
+that destination,
+
+00:01:46.290 --> 00:01:50.509
+it points straight through the sphere,
+perpendicular to the tangent plane.
+
+00:01:50.921 --> 00:01:52.611
+Neither theorem is in trouble.
+
+00:01:53.767 --> 00:01:58.369
+All three experiments relied on our
+ability to recognize a smooth surface.
+
+00:01:58.788 --> 00:02:01.089
+We could see it sitting in ordinary space.
+
+00:02:01.501 --> 00:02:05.904
+Next time, imagine giving two people
+different maps of the same patch of
+
+00:02:05.918 --> 00:02:10.478
+that surface. One person writes down a
+function using her coordinates and
+
+00:02:10.492 --> 00:02:11.771
+checks that it is smooth.
+
+00:02:12.183 --> 00:02:14.271
+The other uses his own coordinates.
+
+00:02:14.683 --> 00:02:16.060
+What makes their answers agree?
+
+00:02:16.472 --> 00:02:20.393
+That question will bring us to coordinate
+charts and smooth structures.
+
+00:02:20.805 --> 00:02:23.362
+For now, keep the three pictures in mind.
+
+00:02:23.774 --> 00:02:27.282
+They give us a reason to care about the
+calculus we are about to build.

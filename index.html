@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fafaf7">
+  <title>What Shape Forces · MAT6310 Differential Topology</title>
+  <meta name="description" content="An interactive lecture on tangent fields, fixed points and Morse theory. Follow the animations, test your predictions and save notes at a moment in the lecture.">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="labs.css">
+  <script defer src="course.js"></script>
+  <script defer src="labs.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<svg class="icon-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4.6a1.2 1.2 0 0 1 1.84-1l13 7.4a1.15 1.15 0 0 1 0 2l-13 7.4A1.2 1.2 0 0 1 6 19.4Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M5 4h5v16H5zm9 0h5v16h-5z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12 5 5 10-11"/></symbol>
+  <symbol id="i-quiz" viewBox="0 0 24 24"><path d="M12 3 4 6.2v6.4c0 3.3 3.3 6.2 8 8.4 4.7-2.2 8-5.1 8-8.4V6.2Z"/><path d="m8.7 12 2.4 2.4 4.6-5.1"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></symbol>
+  <symbol id="i-note" viewBox="0 0 24 24"><path d="M13 4H4v16h16v-9M9 15l1-4 9-9 3 3-9 9zM16.5 4.5l3 3"/></symbol>
+  <symbol id="i-script" viewBox="0 0 24 24"><path d="M4 5h16M4 10h11M4 15h16M4 20h11"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.7"/><path d="m15.5 15.5 5.1 5.1"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4 0v-4m-4-7 3 3 5-5"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3M6 6l1 15h10l1-15m-8 4v7m4-7v7"/></symbol>
+  <symbol id="i-hint" viewBox="0 0 24 24"><path d="M9 17c0-3-4-3.5-4-8a7 7 0 1 1 14 0c0 4.5-4 5-4 8zM10 21h4"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.3"/></symbol>
+</svg>
+<a class="skip" href="#player">Skip to video</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <div class="identity">
+      <img alt="" src="mark.svg" width="39" height="39">
+      <strong>MAT6310</strong>
+      <span>Differential Topology</span>
+    </div>
+    <button type="button" class="progress-button" id="progress-open" aria-haspopup="dialog">
+      <svg class="ring" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15.5"/><circle id="watch-ring" cx="18" cy="18" r="15.5" pathLength="100" stroke-dasharray="0 100"/></svg>
+      <span><b id="watch-stat">Your progress</b><small id="storage-copy">Saved on this device</small></span>
+    </button>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <noscript>Enable JavaScript to play the lecture and use the interactive exercises.</noscript>
+  <p id="load-error" role="alert" hidden></p>
+  <div id="classroom" hidden>
+    <section class="intro" aria-labelledby="lecture-title">
+      <div><div class="eyebrow">Lecture 01</div><h1 id="lecture-title">What Shape Forces</h1></div>
+      <div class="lecture-info">
+        <span><svg class="icon"><use href="#i-clock"/></svg><span id="runtime"></span></span>
+        <span><svg class="icon"><use href="#i-quiz"/></svg><span id="check-count"></span></span>
+        <span id="activity-count"></span>
+      </div>
+    </section>
+    <div class="workspace">
+      <section class="stage" aria-label="Lecture video and transcript">
+        <div class="theatre" id="theatre">
+          <video id="player" playsinline controls preload="metadata" aria-label="Lecture video with English subtitles"></video>
+          <button type="button" id="play-intro" class="start-button" aria-label="Play lecture"><svg class="icon"><use href="#i-play"/></svg></button>
+          <div class="video-problem" id="video-problem" hidden>
+            <b>This chapter could not load.</b>
+            <span>Check your connection or open another chapter.</span>
+            <button type="button" class="btn plain" id="video-retry">Try again</button>
+          </div>
+        </div>
+        <div class="below-player">
+          <div class="now">
+            <span class="eyebrow" id="chapter-label"></span>
+            <h2 id="current-title"></h2>
+          </div>
+          <div class="tools">
+            <button type="button" class="btn plain" id="add-note"><svg class="icon"><use href="#i-note"/></svg>Add note</button>
+            <button type="button" class="btn plain" id="script-toggle" aria-controls="transcript" aria-expanded="false"><svg class="icon"><use href="#i-script"/></svg>Transcript</button>
+          </div>
+        </div>
+        <section class="transcript" id="transcript" hidden aria-label="Chapter transcript">
+          <div class="search-row">
+            <label><svg class="icon"><use href="#i-search"/></svg><input type="search" id="search" placeholder="Search this chapter" aria-label="Search this chapter"></label>
+            <button type="button" class="text-btn" id="follow">Follow video</button>
+          </div>
+          <div id="cue-list" class="cue-list" tabindex="0" aria-label="Select a line to play from that point"></div>
+        </section>
+        <div class="checkpoint-strip" id="next-check">
+          <svg class="icon"><use href="#i-quiz"/></svg><span id="ahead-label"></span>
+          <button type="button" class="text-btn" id="check-open"></button>
+        </div>
+      </section>
+      <aside class="side" aria-label="Lecture workspace">
+        <div class="tabs" role="tablist" aria-label="Study tools">
+          <button type="button" role="tab" aria-selected="true" id="tab-chapters" aria-controls="chapters">Chapters</button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" id="tab-practice" aria-controls="practice">Practice</button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" id="tab-notes" aria-controls="notes">Notes</button>
+        </div>
+        <section role="tabpanel" id="chapters" aria-labelledby="tab-chapters">
+          <div id="chapter-list"></div>
+        </section>
+        <section role="tabpanel" id="practice" aria-labelledby="tab-practice" hidden>
+          <div class="practice-top"><strong id="score"></strong><span id="first-score"></span></div>
+          <div id="practice-list"></div>
+        </section>
+        <section role="tabpanel" id="notes" aria-labelledby="tab-notes" hidden>
+          <form id="note-form">
+            <div class="note-pin"><label for="note-body" id="note-place"></label><button type="button" id="update-pin" class="text-btn">Use current time</button></div>
+            <textarea id="note-body" rows="4" maxlength="4000" placeholder="What would you like to remember or ask?" required></textarea>
+            <div class="note-buttons"><button type="button" id="export-notes" class="text-btn">Export notes</button><button type="submit" id="save-note" class="btn primary" disabled>Save note</button></div>
+          </form>
+          <div id="note-list"></div>
+        </section>
+      </aside>
+    </div>
+    <footer>
+      <div><b>MAT6310</b> <span>Based on Prof. Houyong’s lectures, with notes by Jiang Zhexin.</span></div>
+      <span>English subtitles · Synthetic narration by Andrew</span>
+    </footer>
+  </div>
+</main>
+<dialog id="quiz" aria-labelledby="question">
+  <div class="dialog-body">
+    <div class="dialog-head">
+      <span class="eyebrow" id="question-number"></span>
+      <button type="button" id="dismiss-quiz" class="icon-btn" aria-label="Close checkpoint"><svg class="icon"><use href="#i-close"/></svg></button>
+    </div>
+    <div id="quiz-section" class="secondary"></div>
+    <h2 id="question"></h2>
+    <form id="quiz-form">
+      <div id="answers" role="radiogroup" aria-labelledby="question"></div>
+      <button type="button" id="hint-toggle" class="text-btn" aria-expanded="false" aria-controls="hint"><svg class="icon"><use href="#i-hint"/></svg><span>Show hint</span></button>
+      <p id="hint" hidden></p>
+      <section id="feedback" role="status" hidden><b id="result-label"></b><p id="result-text"></p><span class="secondary" id="attempt-copy"></span></section>
+      <button type="button" id="quiz-explore" class="btn plain" aria-haspopup="dialog" hidden>Try the experiment</button>
+      <div class="actions">
+        <button type="button" class="text-btn" id="quiz-later">Save for later</button>
+        <button type="button" class="btn plain" id="quiz-retry" hidden>Try again</button>
+        <button type="submit" class="btn primary" id="submit-answer" disabled>Check answer</button>
+        <button type="button" class="btn primary" id="quiz-continue" hidden>Continue lecture</button>
+      </div>
+    </form>
+  </div>
+</dialog>
+<dialog id="lab-dialog" aria-labelledby="lab-label">
+  <div class="lab-head">
+    <span class="eyebrow" id="lab-label"></span>
+    <button type="button" class="icon-btn" id="lab-close" aria-label="Close experiment"><svg class="icon"><use href="#i-close"/></svg></button>
+  </div>
+  <div id="lab-mount"></div>
+  <div class="lab-foot"><button type="button" class="btn primary" id="lab-back">Back to feedback</button></div>
+</dialog>
+<dialog id="records" aria-labelledby="records-title">
+  <div class="dialog-body">
+    <div class="dialog-head">
+      <h2 id="records-title">Your progress</h2>
+      <button type="button" class="icon-btn" id="records-close" aria-label="Close progress"><svg class="icon"><use href="#i-close"/></svg></button>
+    </div>
+    <p id="save-summary" class="secondary"></p>
+    <div class="metrics" id="metrics"></div>
+    <div id="record-actions" class="actions">
+      <button type="button" class="text-btn danger" id="reset-init">Reset progress</button>
+      <button type="button" class="btn primary" id="export-results">Export record</button>
+    </div>
+    <div id="reset-prompt" hidden>
+      <p>Clear your watch history, answers and saved position for this lecture?</p>
+      <label class="also-delete"><input id="clear-notes" type="checkbox"> Also delete my notes</label>
+      <div class="actions"><button type="button" class="btn plain" id="reset-cancel">Cancel</button><button type="button" class="btn destructive" id="reset-do">Confirm reset</button></div>
+    </div>
+  </div>
+</dialog>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

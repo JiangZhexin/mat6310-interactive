@@ -1,0 +1,387 @@
+WEBVTT
+
+00:00:04.100 --> 00:00:05.620
+Now change the experiment.
+
+00:00:06.039 --> 00:00:10.328
+Keep the sphere, put away the rod, and
+imagine drawing a weather map.
+
+00:00:10.740 --> 00:00:13.808
+At each point, measure the horizontal wind
+at noon.
+
+00:00:14.220 --> 00:00:18.084
+There's one reading at each location, all
+taken at the same instant.
+
+00:00:18.496 --> 00:00:20.925
+Draw an arrow in the direction of the
+wind,
+
+00:00:21.181 --> 00:00:23.226
+with its length proportional to the speed.
+
+00:00:23.638 --> 00:00:25.726
+A calm spot gets the zero vector.
+
+00:00:26.138 --> 00:00:27.544
+Notice what we've changed.
+
+00:00:27.956 --> 00:00:31.720
+With the pendulum we were collecting all
+possible velocities at each
+
+00:00:31.735 --> 00:00:35.399
+position. A wind map picks just one vector
+at each point.
+
+00:00:35.811 --> 00:00:38.453
+This is what we mean by a tangent vector
+field.
+
+00:00:39.600 --> 00:00:41.986
+The word horizontal deserves a moment.
+
+00:00:42.405 --> 00:00:46.965
+For someone standing on a sphere,
+horizontal means perpendicular to the
+
+00:00:46.979 --> 00:00:51.780
+local radius. A direction that's
+horizontal at the equator can point
+
+00:00:51.794 --> 00:00:53.300
+straight up at the north pole.
+
+00:00:53.712 --> 00:00:57.007
+You might be tempted to draw the same long
+arrow everywhere,
+
+00:00:57.434 --> 00:00:59.238
+all pointing toward the top of the room.
+
+00:00:59.649 --> 00:01:03.754
+That gives a beautifully uniform
+collection of arrows in three-dimensional
+
+00:01:03.769 --> 00:01:07.576
+space. The trouble is that some of them
+stick out of the surface.
+
+00:01:07.988 --> 00:01:12.206
+Our wind has to stay tangent, even on the
+far side of the globe where we
+
+00:01:12.220 --> 00:01:12.973
+can't see it.
+
+00:01:14.133 --> 00:01:15.454
+There's one more condition.
+
+00:01:15.873 --> 00:01:20.234
+If I walk a very short distance, I want
+the wind vector to change by very
+
+00:01:20.248 --> 00:01:22.421
+little. We call that continuity.
+
+00:01:22.833 --> 00:01:25.106
+Picture walking across a seam on a map.
+
+00:01:25.518 --> 00:01:29.694
+If the arrows suddenly flip from a strong
+east wind to a strong west wind,
+
+00:01:29.950 --> 00:01:31.526
+the map fails this condition.
+
+00:01:31.938 --> 00:01:36.186
+But if the wind dies away to zero first
+and then builds up in the opposite
+
+00:01:36.200 --> 00:01:39.098
+direction, the vectors can change
+continuously.
+
+00:01:39.510 --> 00:01:41.058
+That's a useful distinction.
+
+00:01:41.470 --> 00:01:46.186
+A zero vector has no preferred direction,
+but it still fits perfectly well
+
+00:01:46.200 --> 00:01:47.620
+into a continuous field.
+
+00:01:48.767 --> 00:01:51.423
+Let's try to design a wind with no calm
+spots.
+
+00:01:51.842 --> 00:01:54.839
+Give the globe a steady spin about a
+vertical axis.
+
+00:01:55.251 --> 00:01:59.413
+Imagine painting a small dot at the
+equator and another much closer to the
+
+00:01:59.427 --> 00:02:03.844
+north pole. During one revolution, each
+dot travels once around its own
+
+00:02:03.859 --> 00:02:08.276
+circle. They finish at the same time, but
+the equatorial dot has much
+
+00:02:08.291 --> 00:02:11.842
+farther to go. So which velocity arrow
+should be longer?
+
+00:02:12.254 --> 00:02:13.404
+The one at the equator.
+
+00:02:13.816 --> 00:02:16.998
+Moving toward the axis, the circles get
+smaller,
+
+00:02:17.339 --> 00:02:18.617
+and the arrows get shorter.
+
+00:02:19.029 --> 00:02:23.063
+Think about the difference between angular
+speed and distance traveled per
+
+00:02:23.078 --> 00:02:26.657
+second. Keep following that pattern all
+the way to the pole.
+
+00:02:27.800 --> 00:02:30.371
+The two points on the axis don't move at
+all.
+
+00:02:30.790 --> 00:02:33.972
+We've made a continuous tangent field with
+two zeros.
+
+00:02:34.384 --> 00:02:37.722
+A natural objection is that we chose the
+poles ourselves.
+
+00:02:38.134 --> 00:02:41.784
+There was nothing special about the
+vertical direction in the original
+
+00:02:41.798 --> 00:02:45.662
+problem. So let's loosen the axis and tip
+it to one side,
+
+00:02:46.074 --> 00:02:49.100
+keeping the globe spinning steadily about
+the new axis.
+
+00:02:49.511 --> 00:02:53.489
+Before we do that, decide where you expect
+the calm spots to go.
+
+00:02:53.901 --> 00:02:56.855
+Can tilting the axis make every single
+arrow nonzero,
+
+00:02:57.296 --> 00:02:59.199
+or will some points still be at rest?
+
+00:02:59.611 --> 00:03:01.372
+Mark your prediction on the sphere.
+
+00:03:06.933 --> 00:03:08.482
+Look at the old north pole.
+
+00:03:08.900 --> 00:03:12.253
+It now travels around a circle, so the
+wind there has picked up.
+
+00:03:12.665 --> 00:03:16.684
+Meanwhile, the tilted axis meets the
+sphere at two new points.
+
+00:03:17.096 --> 00:03:18.744
+Those are our new calm spots.
+
+00:03:19.156 --> 00:03:21.088
+We've managed to move the zeros.
+
+00:03:21.500 --> 00:03:23.275
+We haven't managed to get rid of them.
+
+00:03:23.687 --> 00:03:26.486
+How much can we conclude from this little
+experiment?
+
+00:03:26.898 --> 00:03:29.696
+We've tried winds made by spinning a rigid
+sphere.
+
+00:03:30.108 --> 00:03:32.409
+Real wind maps are much more flexible.
+
+00:03:32.821 --> 00:03:36.060
+They can speed up in one region, slow down
+in another,
+
+00:03:36.386 --> 00:03:37.452
+and bend around a storm.
+
+00:03:37.864 --> 00:03:39.980
+Could a more ingenious design succeed?
+
+00:03:41.133 --> 00:03:42.710
+Here's the remarkable result.
+
+00:03:43.129 --> 00:03:47.234
+Every continuous tangent vector field on
+the two-dimensional sphere vanishes
+
+00:03:47.248 --> 00:03:50.629
+somewhere. This is often called the hairy
+ball theorem.
+
+00:03:51.041 --> 00:03:55.132
+Think of trying to comb a ball covered in
+hair so that each hair lies flat
+
+00:03:55.146 --> 00:03:58.711
+along the surface. If every hair gave us a
+well-defined,
+
+00:03:58.995 --> 00:04:03.299
+nonzero tangent direction, and the
+directions varied continuously,
+
+00:04:03.626 --> 00:04:06.623
+we would have exactly the wind map we've
+been trying to make.
+
+00:04:07.035 --> 00:04:08.825
+The theorem says we can't do it.
+
+00:04:09.237 --> 00:04:13.214
+However elaborate the pattern, somewhere
+the requirements have to give way.
+
+00:04:13.626 --> 00:04:17.063
+For a continuous tangent wind, that means
+zero speed.
+
+00:04:18.200 --> 00:04:22.774
+Suppose a classmate writes down that every
+wind map on a sphere has exactly
+
+00:04:22.788 --> 00:04:25.906
+two calm spots. Where did that number come
+from?
+
+00:04:26.318 --> 00:04:27.965
+The picture of the spinning globe.
+
+00:04:28.377 --> 00:04:31.374
+The theorem itself only promises at least
+one.
+
+00:04:31.786 --> 00:04:34.627
+To see how much freedom the word somewhere
+leaves us,
+
+00:04:34.854 --> 00:04:39.201
+imagine gradually slowing the rotating
+wind as it approaches the equator
+
+00:04:39.215 --> 00:04:43.604
+from either side. Let its speed fall all
+the way to zero along the equator.
+
+00:04:44.016 --> 00:04:47.667
+Now we have a whole circle of calm points
+as well as the two poles.
+
+00:04:48.079 --> 00:04:51.715
+We've changed the speed continuously while
+keeping the arrows tangent.
+
+00:04:52.867 --> 00:04:56.674
+Now suppose you download wind measurements
+from a thousand weather stations.
+
+00:04:57.092 --> 00:04:59.649
+Every station reports a positive speed.
+
+00:05:00.061 --> 00:05:02.902
+Has the theorem just failed an
+experimental test?
+
+00:05:03.314 --> 00:05:05.899
+Take a moment to separate the data from
+the model.
+
+00:05:06.311 --> 00:05:09.678
+Imagine plotting each reading as a single
+dot on a globe.
+
+00:05:10.089 --> 00:05:14.109
+The stations tell us what happens at a
+thousand individual locations.
+
+00:05:14.521 --> 00:05:18.555
+The theorem concerns a continuous field
+defined at every point of the
+
+00:05:18.570 --> 00:05:21.836
+sphere. A calm point might lie between
+stations.
+
+00:05:22.248 --> 00:05:25.061
+And if the instrument also measures
+vertical motion,
+
+00:05:25.430 --> 00:05:27.390
+you're looking at a different kind of
+vector.
+
+00:05:27.802 --> 00:05:31.808
+Before using the result, we have to know
+what was measured and where the
+
+00:05:31.822 --> 00:05:32.902
+model applies.
+
+00:05:34.033 --> 00:05:37.229
+Let's keep the idea of motion and change
+what we record.
+
+00:05:37.648 --> 00:05:42.222
+So far, an arrow has told us how fast a
+point is moving at one instant.
+
+00:05:42.634 --> 00:05:46.512
+Now take two photographs, one before a
+movement and one after.
+
+00:05:46.924 --> 00:05:50.986
+Pick a marked point in the first
+photograph and find its destination in the
+
+00:05:51.000 --> 00:05:54.637
+second. The new record pairs a point with
+another point.
+
+00:05:55.049 --> 00:05:58.685
+We're going to ask whether any point ends
+up exactly where it began.
+
+00:05:59.097 --> 00:06:01.938
+To make the question concrete, start with
+a hoop,
+
+00:06:02.378 --> 00:06:05.375
+and then imagine filling in the entire
+disk inside it.

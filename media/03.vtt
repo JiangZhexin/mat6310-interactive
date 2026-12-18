@@ -1,0 +1,481 @@
+WEBVTT
+
+00:00:04.100 --> 00:00:06.813
+On the sphere, we gave each point a
+velocity.
+
+00:00:07.232 --> 00:00:08.780
+Let's change the experiment.
+
+00:00:09.192 --> 00:00:11.664
+This time, give each point a destination.
+
+00:00:12.076 --> 00:00:16.152
+A point whose destination is its own
+starting position is called a fixed
+
+00:00:16.166 --> 00:00:20.470
+point. Imagine a thin circular hoop with
+little ink marks all around it.
+
+00:00:20.882 --> 00:00:23.169
+Turn it through ninety degrees about its
+center.
+
+00:00:23.581 --> 00:00:25.982
+Now fill in the hoop to make a closed
+disk,
+
+00:00:26.380 --> 00:00:29.348
+mark the whole disk, and give it the very
+same turn.
+
+00:00:29.760 --> 00:00:31.380
+Track the individual marks.
+
+00:00:31.792 --> 00:00:33.865
+Which of these two maps has a fixed point?
+
+00:00:34.277 --> 00:00:36.820
+The turn of the circle, the turn of the
+disk,
+
+00:00:37.246 --> 00:00:38.624
+both, or neither?
+
+00:00:44.167 --> 00:00:46.539
+Only the turn of the disk has a fixed
+point.
+
+00:00:46.958 --> 00:00:49.117
+Look at the mark on the far right of the
+hoop.
+
+00:00:49.529 --> 00:00:53.009
+After a counterclockwise quarter turn, it
+sits at the top.
+
+00:00:53.421 --> 00:00:56.304
+Every mark around the rim has changed its
+address,
+
+00:00:56.645 --> 00:00:59.514
+even though the outline looks exactly as
+it did before.
+
+00:00:59.926 --> 00:01:02.171
+You might want to nominate the center of
+the hoop.
+
+00:01:02.583 --> 00:01:04.117
+There's a lovely catch here.
+
+00:01:04.529 --> 00:01:06.546
+The center isn't a point of the circle.
+
+00:01:06.958 --> 00:01:10.622
+Fill in the disk, and the center becomes
+an eligible candidate.
+
+00:01:11.034 --> 00:01:15.509
+Under this rotation it stays put, while
+every other point travels along a
+
+00:01:15.523 --> 00:01:16.503
+circular arc.
+
+00:01:17.633 --> 00:01:20.048
+Perhaps the center has some special
+privilege.
+
+00:01:20.467 --> 00:01:22.910
+Let's put that idea under a little
+pressure.
+
+00:01:23.322 --> 00:01:26.518
+Pick a target inside the disk, well away
+from the center.
+
+00:01:26.930 --> 00:01:30.126
+Use this same target when you assign every
+destination.
+
+00:01:30.538 --> 00:01:34.359
+For any starting point, draw the straight
+segment from that point to the
+
+00:01:34.373 --> 00:01:37.967
+target. The destination is the midpoint of
+this segment.
+
+00:01:38.379 --> 00:01:40.794
+Apply the rule once to the entire disk,
+
+00:01:40.992 --> 00:01:45.311
+including its rim. Before the picture
+changes, make two predictions.
+
+00:01:45.722 --> 00:01:47.242
+Where does the old center land?
+
+00:01:47.654 --> 00:01:51.703
+And which starting point, if any, is
+already at its own destination?
+
+00:01:57.233 --> 00:02:00.529
+The center lands halfway between the
+center and the target.
+
+00:02:00.948 --> 00:02:02.780
+The target itself stays put.
+
+00:02:03.192 --> 00:02:07.709
+Its segment has length zero, so its
+midpoint is exactly where it started.
+
+00:02:08.121 --> 00:02:11.388
+Every other point takes a positive step
+toward the target.
+
+00:02:11.800 --> 00:02:15.635
+Imagine choosing a different target and
+running the experiment again.
+
+00:02:16.047 --> 00:02:18.860
+You can put the fixed point almost
+anywhere you like.
+
+00:02:19.271 --> 00:02:21.572
+In fact, you can put it right on the rim.
+
+00:02:21.984 --> 00:02:26.331
+The segment from any point of the disk to
+a boundary point still lies inside
+
+00:02:26.345 --> 00:02:30.578
+the closed disk. That little word closed
+lets us keep the boundary in the
+
+00:02:30.592 --> 00:02:31.075
+picture.
+
+00:02:32.233 --> 00:02:33.625
+Let's give the target a name.
+
+00:02:34.044 --> 00:02:38.206
+Call it A. The midpoint rule sends X to
+the average of X and A.
+
+00:02:38.632 --> 00:02:42.808
+Keep the original disk faintly visible and
+follow the images of the points
+
+00:02:42.822 --> 00:02:45.550
+on its rim. They trace a smaller circle.
+
+00:02:45.962 --> 00:02:49.044
+The whole image is a disk of half the
+original radius,
+
+00:02:49.172 --> 00:02:50.720
+with its center halfway to A.
+
+00:02:51.217 --> 00:02:54.683
+Large parts of the original disk receive
+no points at all.
+
+00:02:55.095 --> 00:02:59.030
+This is an important distinction when you
+read the words maps the disk into
+
+00:02:59.044 --> 00:03:02.268
+itself. Every destination must lie in the
+disk.
+
+00:03:02.680 --> 00:03:06.033
+We don't require every possible
+destination to be used.
+
+00:03:07.167 --> 00:03:09.510
+We've seen two different maps of the disk,
+
+00:03:09.766 --> 00:03:11.712
+each with exactly one fixed point.
+
+00:03:12.131 --> 00:03:15.114
+Before you put the word exactly into a
+conjecture,
+
+00:03:15.469 --> 00:03:17.628
+try the simplest possible instruction.
+
+00:03:18.040 --> 00:03:19.588
+Leave every point where it is.
+
+00:03:20.000 --> 00:03:21.364
+That's the identity map.
+
+00:03:21.776 --> 00:03:24.361
+The whole disk is now made of fixed
+points.
+
+00:03:24.773 --> 00:03:27.188
+There's a useful way to compare these
+pictures.
+
+00:03:27.600 --> 00:03:30.696
+At each starting point draw an arrow to
+its destination.
+
+00:03:31.108 --> 00:03:34.034
+For the identity, every arrow has length
+zero.
+
+00:03:34.446 --> 00:03:37.600
+For the midpoint map, just one arrow has
+length zero.
+
+00:03:38.012 --> 00:03:40.156
+These are displacement arrows in the
+plane.
+
+00:03:40.568 --> 00:03:43.168
+They record the result of applying the map
+once.
+
+00:03:44.300 --> 00:03:45.820
+Here's the remarkable part.
+
+00:03:46.239 --> 00:03:49.605
+Take any continuous map of the closed disk
+into itself.
+
+00:03:50.017 --> 00:03:54.193
+Somewhere in that disk, at least one point
+must land exactly where it
+
+00:03:54.207 --> 00:03:57.233
+started. This is the Brouwer fixed point
+theorem.
+
+00:03:57.645 --> 00:04:01.992
+It works in every dimension, with the
+closed unit ball in place of our disk.
+
+00:04:02.403 --> 00:04:05.046
+In one dimension that ball is a closed
+interval.
+
+00:04:05.457 --> 00:04:09.122
+In three dimensions it's the solid ball,
+including its surface.
+
+00:04:09.534 --> 00:04:13.114
+The theorem gives you the existence of a
+fixed point before you know the
+
+00:04:13.128 --> 00:04:14.435
+formula for the map.
+
+00:04:14.847 --> 00:04:18.881
+Finding its location can be a very
+different mathematical problem.
+
+00:04:20.033 --> 00:04:22.562
+What work is continuity doing in that
+statement?
+
+00:04:22.980 --> 00:04:27.185
+Return to our midpoint rule and slide your
+starting point slowly across the
+
+00:04:27.199 --> 00:04:30.850
+disk. Its destination moves smoothly along
+with it.
+
+00:04:31.262 --> 00:04:35.367
+Now imagine a controller who sends every
+point to one chosen target,
+
+00:04:35.694 --> 00:04:37.015
+with a single exception.
+
+00:04:37.426 --> 00:04:39.841
+The target itself gets sent somewhere
+else.
+
+00:04:40.253 --> 00:04:42.313
+No point stays put under that rule.
+
+00:04:42.725 --> 00:04:46.020
+But watch what happens as the starting
+point approaches the target.
+
+00:04:46.432 --> 00:04:50.054
+The destination sits absolutely still
+until the last instant,
+
+00:04:50.395 --> 00:04:54.827
+when it jumps. That single exception is
+enough to destroy continuity,
+
+00:04:55.239 --> 00:04:57.512
+so the new rule falls outside the theorem.
+
+00:04:58.667 --> 00:05:00.925
+Let's give ourselves a new design problem.
+
+00:05:01.344 --> 00:05:05.733
+This time we want a map from the entire
+closed disk to its boundary circle.
+
+00:05:06.145 --> 00:05:07.821
+There's one condition on the rim.
+
+00:05:08.233 --> 00:05:11.273
+Every boundary point must stay exactly
+where it is.
+
+00:05:11.685 --> 00:05:15.563
+In the interior, you're free to choose any
+destination on the circle,
+
+00:05:15.889 --> 00:05:18.688
+as long as your choices fit together
+continuously.
+
+00:05:19.100 --> 00:05:22.281
+A map like this would be called a
+retraction onto the boundary.
+
+00:05:22.693 --> 00:05:24.540
+It would have plenty of fixed points.
+
+00:05:24.952 --> 00:05:27.438
+Every single point on the rim would be
+fixed.
+
+00:05:27.850 --> 00:05:29.867
+So the question here is quite different.
+
+00:05:30.279 --> 00:05:33.290
+Can we satisfy all those boundary
+instructions at once?
+
+00:05:34.433 --> 00:05:36.081
+Take a moment to invent a rule.
+
+00:05:36.500 --> 00:05:38.872
+The most tempting one is to start at the
+center,
+
+00:05:39.213 --> 00:05:43.687
+draw a ray through your chosen point, and
+follow that ray out to the circle.
+
+00:05:44.099 --> 00:05:46.102
+On the rim this works beautifully.
+
+00:05:46.514 --> 00:05:50.079
+Each boundary point is already at the end
+of its own radius.
+
+00:05:50.491 --> 00:05:52.920
+Now choose a point just to the right of
+the center.
+
+00:05:53.332 --> 00:05:56.017
+Its destination is the eastern edge of the
+disk.
+
+00:05:56.429 --> 00:05:58.545
+Choose a point just to the left instead.
+
+00:05:58.957 --> 00:06:01.088
+Its destination is the western edge.
+
+00:06:01.500 --> 00:06:04.710
+Bring those starting points closer and
+closer together.
+
+00:06:05.122 --> 00:06:08.006
+Their destinations stay a full diameter
+apart.
+
+00:06:09.167 --> 00:06:13.144
+At the center, the radial instruction has
+no direction to follow.
+
+00:06:13.563 --> 00:06:17.057
+Choosing an arbitrary destination there
+won't repair that jump.
+
+00:06:17.469 --> 00:06:19.926
+Now comes the distinction I want you to
+remember.
+
+00:06:20.338 --> 00:06:24.429
+We tried one particular construction, and
+we found its weak spot.
+
+00:06:24.841 --> 00:06:27.796
+A cleverer construction might seem worth
+looking for.
+
+00:06:28.208 --> 00:06:32.483
+The no retraction theorem tells us that
+every continuous attempt to meet
+
+00:06:32.497 --> 00:06:34.131
+these requirements must fail.
+
+00:06:34.543 --> 00:06:38.804
+This is the disk version of a result about
+compact smooth manifolds with
+
+00:06:38.818 --> 00:06:43.378
+nonempty boundary. Later in the course
+we'll see why this boundary problem
+
+00:06:43.392 --> 00:06:46.674
+and Brouwer's fixed point theorem appear
+side by side.
+
+00:06:47.833 --> 00:06:50.845
+Think about the information we needed to
+ask these questions.
+
+00:06:51.264 --> 00:06:54.786
+For the wind on a sphere, each point
+carried a tangent vector.
+
+00:06:55.198 --> 00:06:58.366
+For a motion of the disk, each point had a
+destination.
+
+00:06:58.778 --> 00:07:02.528
+Let's give each point something even
+simpler, just one real number.
+
+00:07:02.940 --> 00:07:06.732
+Picture the disk standing upright and
+measure the height of each point above
+
+00:07:06.746 --> 00:07:11.363
+the floor. A horizontal plane picks out
+all the points at a chosen height.
+
+00:07:11.775 --> 00:07:14.815
+Now imagine making that same measurement
+on a sphere,
+
+00:07:15.212 --> 00:07:17.201
+and then on a surface with a hole through
+it.
+
+00:07:17.613 --> 00:07:21.491
+As the water rises, how much of the shape
+could you reconstruct just by
+
+00:07:21.505 --> 00:07:22.783
+watching the waterline?
