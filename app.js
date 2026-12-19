@@ -291,8 +291,8 @@ function loadChapter(i, start = 0, autoplay = false) {
   state.position[chapter.id] = at;
   save();
   player.poster = chapter.poster || '';
-  player.setAttribute('aria-label',chapter.title+' · English narration and subtitles');
-  player.src = chapter.src;
+  player.setAttribute('aria-label',chapter.title+' · Chinese and English subtitles · Synthetic English narration by Andrew');
+  player.src = chapter.src + (location.protocol === 'https:' ? '?cc=zh-en-1' : '');
   player.defaultPlaybackRate = oldRate;
   player.playbackRate = oldRate;
   $('play-intro').hidden = autoplay;
@@ -646,12 +646,20 @@ function buildTranscript() {
   const list = $('cue-list');
   list.replaceChildren();
   chapter.cues.forEach((cue,i) => {
-    const copy = String(cue.text).replace(/\s+/g,' ').trim();
-    if (query && !copy.toLowerCase().includes(query)) return;
+    const en = String(cue.text ?? '').replace(/\s+/g,' ').trim();
+    const zh = String(cue.zh ?? '').replace(/\s+/g,' ').trim();
+    if (query && !en.toLowerCase().includes(query) && !zh.toLowerCase().includes(query)) return;
     const btn = make('button','cue');
     btn.type = 'button';
     btn.dataset.cue = i;
-    btn.append(make('time','',time(cue.start)),make('span','',copy));
+    const lines = make('span','cue-lines');
+    if (zh) {
+      const translation = make('span','cue-zh',zh);
+      translation.lang = 'zh-Hans';
+      lines.append(translation);
+    }
+    lines.append(make('span','cue-en',en));
+    btn.append(make('time','',time(cue.start)),lines);
     btn.onclick = () => { jump(index,cue.start); showPlayer(); };
     list.append(btn);
   });

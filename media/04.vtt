@@ -1,545 +1,581 @@
 WEBVTT
 
 00:00:04.100 --> 00:00:07.864
-We have put arrows on a sphere and moved
-points around a disk.
+我们在球面上画过箭头，也让圆盘里的点动了起来。
+We have put arrows on a sphere and moved points around a disk.
 
 00:00:08.283 --> 00:00:10.811
-Let me give you a much simpler instrument
-this time.
+这次，我们换个更简单的仪器。
+Let me give you a much simpler instrument this time.
 
 00:00:11.223 --> 00:00:12.473
+它只做一件事。
 It does just one thing.
 
 00:00:12.885 --> 00:00:14.746
+把它贴在曲面上的一点，
 Touch it to a point on a surface,
 
 00:00:15.016 --> 00:00:17.786
-and it tells you how high that point is
-above the floor.
+它就能告诉你这一点离地面有多高。
+and it tells you how high that point is above the floor.
 
 00:00:18.198 --> 00:00:22.488
-Imagine we can collect these readings, but
-we cannot see the whole surface
+假设我们能收集这些读数，却看不到曲面的全貌。
+Imagine we can collect these readings, but we cannot see the whole surface
 
 00:00:22.502 --> 00:00:25.328
-at once. Could we tell a sphere from a
-torus?
+我们能分清球面和环面吗？
+at once. Could we tell a sphere from a torus?
 
 00:00:25.740 --> 00:00:29.774
-More interestingly, if I offered you the
-chance to watch just a few heights
+更有意思的是，如果只能选几个高度仔细观察，
+More interestingly, if I offered you the chance to watch just a few heights
 
 00:00:29.789 --> 00:00:32.289
-very closely, which heights would you
-choose?
+你会选哪些高度？
+very closely, which heights would you choose?
 
 00:00:33.433 --> 00:00:34.612
+先看球面。
 Start on a sphere.
 
 00:00:35.031 --> 00:00:39.179
-At a point on the equator, you can head
-north and gain height immediately.
+从赤道上一点往北走，高度立刻就会上升。
+At a point on the equator, you can head north and gain height immediately.
 
 00:00:39.591 --> 00:00:41.253
+现在站到最高点。
 Now stand at the very top.
 
 00:00:41.665 --> 00:00:43.966
-Whichever way you set off along the
-surface,
+无论沿球面朝哪个方向走，
+Whichever way you set off along the surface,
 
 00:00:44.278 --> 00:00:46.011
+起步的方向都水平。
 your path begins horizontally.
 
 00:00:46.423 --> 00:00:48.880
-Your height can certainly change as you
-walk,
+走起来以后，高度当然会变，
+Your height can certainly change as you walk,
 
 00:00:49.165 --> 00:00:51.409
+但起初的高度变化率为零。
 but its initial rate of change is zero.
 
 00:00:51.821 --> 00:00:53.682
+最低点也是如此。
 The same thing happens at the bottom.
 
 00:00:54.094 --> 00:00:57.560
-These are the two critical points of this
-particular height function.
+这两点就是这个高度函数的两个临界点。
+These are the two critical points of this particular height function.
 
 00:00:57.971 --> 00:01:00.500
+要看所有切向方向才能判断。
 The test involves every tangent direction.
 
 00:01:00.912 --> 00:01:04.506
-Walking east along the equator also keeps
-your height constant,
+沿赤道向东走，高度也保持不变，
+Walking east along the equator also keeps your height constant,
 
 00:01:04.875 --> 00:01:08.710
-but that single observation would never
-make your starting point critical.
+但光凭这点，不能说出发点就是临界点。
+but that single observation would never make your starting point critical.
 
 00:01:09.867 --> 00:01:12.637
-Now take a hollow tube, bend it into a
-ring,
+现在，把一根空心管弯成一个环，
+Now take a hollow tube, bend it into a ring,
 
 00:01:12.963 --> 00:01:14.682
+只看它的表面。
 and think only about its surface.
 
 00:01:15.101 --> 00:01:19.035
-Stand the ring upright, like a wheel, so
-that you can look straight through
+像车轮一样把环竖起来，正对着中间的孔看过去。
+Stand the ring upright, like a wheel, so that you can look straight through
 
 00:01:19.050 --> 00:01:21.337
+就保持这个摆法。
 the hole. Keep that orientation.
 
 00:01:21.748 --> 00:01:23.865
+测量高度的方向很重要。
 It matters which way we measure height.
 
 00:01:24.277 --> 00:01:27.558
-The very bottom and the very top are easy
-to find.
+最高点和最低点都很容易找。
+The very bottom and the very top are easy to find.
 
 00:01:27.970 --> 00:01:31.209
-Look more carefully at the lower and upper
-edges of the hole.
+再仔细看孔的下沿和上沿。
+Look more carefully at the lower and upper edges of the hole.
 
 00:01:31.621 --> 00:01:35.584
-At each of those two points the tangent
-plane is horizontal as well.
+在这两点，切平面也都是水平的。
+At each of those two points the tangent plane is horizontal as well.
 
 00:01:35.996 --> 00:01:39.589
-We have found four interesting places, at
-four different heights.
+我们找到了四个特别的点，高度各不相同。
+We have found four interesting places, at four different heights.
 
 00:01:40.001 --> 00:01:42.317
+多出来的两个点有什么作用呢？
 Let us see what those extra two places do.
 
 00:01:43.467 --> 00:01:46.123
+想象把环面慢慢放进水箱。
 Imagine lowering this surface into a tank.
 
 00:01:46.542 --> 00:01:50.079
-To keep the picture still, we will let the
-water rise instead.
+为了让环面保持不动，我们让水位慢慢升高。
+To keep the picture still, we will let the water rise instead.
 
 00:01:50.490 --> 00:01:52.067
+注意看两样东西。
 There are two things to watch.
 
 00:01:52.479 --> 00:01:55.959
-Right at the water level, draw a bright
-line on the surface.
+在水面与环面相交的地方，画一条亮线。
+Right at the water level, draw a bright line on the surface.
 
 00:01:56.371 --> 00:02:00.036
-That line consists of the points whose
-height equals the current water
+这条水线由高度恰好等于当前水位的点组成。
+That line consists of the points whose height equals the current water
 
 00:02:00.050 --> 00:02:04.312
-level. Now give a different color to
-everything on the surface at or below
+再换一种颜色，标出环面上高度不超过水位的所有点。
+level. Now give a different color to everything on the surface at or below
 
 00:02:04.326 --> 00:02:08.289
-that height. We call this entire wet
-region a sublevel set.
+这整片浸湿的部分，叫作次水平集。
+that height. We call this entire wet region a sublevel set.
 
 00:02:08.701 --> 00:02:11.584
-If I ask you to count loops, follow the
-bright line.
+要数有几个圈，就沿着亮线看。
+If I ask you to count loops, follow the bright line.
 
 00:02:11.996 --> 00:02:15.462
-If I ask where you can walk, use all of
-the colored surface.
+要判断能走到哪儿，就看整片涂了色的曲面。
+If I ask where you can walk, use all of the colored surface.
 
 00:02:16.600 --> 00:02:20.236
-With the water below the lowest point, the
-whole ring is dry.
+水位低于最低点时，整个环面都是干的。
+With the water below the lowest point, the whole ring is dry.
 
 00:02:20.655 --> 00:02:22.729
+让水位刚刚越过最低点。
 Raise the level just past that minimum.
 
 00:02:23.141 --> 00:02:24.746
+有一小片浸湿了。
 A little wet patch appears.
 
 00:02:25.158 --> 00:02:29.121
-You could cut out a small round piece of
-stretchable rubber and fit it over
+你可以剪一小块圆形橡胶片，把它拉伸到贴合这片湿面，
+You could cut out a small round piece of stretchable rubber and fit it over
 
 00:02:29.135 --> 00:02:30.698
+不必把它撕开。
 that patch without tearing it.
 
 00:02:31.110 --> 00:02:33.979
-That is the sense in which the wet surface
-is a disk.
+从这个意义上说，湿面是个圆盘。
+That is the sense in which the wet surface is a disk.
 
 00:02:34.391 --> 00:02:36.777
+它的边界是一条闭合曲线。
 Its boundary is a single closed loop.
 
 00:02:37.189 --> 00:02:38.780
+让水位再高些。
 Let the water rise some more.
 
 00:02:39.192 --> 00:02:42.601
-The patch stretches around the tube, and
-the loop gets longer.
+湿面沿管壁伸展，边界也跟着变长。
+The patch stretches around the tube, and the loop gets longer.
 
-00:02:43.013 --> 00:02:46.152
-At which moment would you first have to
-change your description of the
-
-00:02:46.166 --> 00:02:46.692
-patch?
+00:02:43.013 --> 00:02:46.692
+从哪一刻起，湿面就不再是一个圆盘？
+At which moment would you first have to change your description of the patch?
 
 00:02:47.833 --> 00:02:50.120
-Stop just below the lower edge of the
-hole.
+先停在孔的下沿稍下方。
+Stop just below the lower edge of the hole.
 
 00:02:50.539 --> 00:02:54.374
-Trace the waterline around the back of the
-tube and all the way back to your
+沿水线绕到管子背面，再一路回到起点。
+Trace the waterline around the back of the tube and all the way back to your
 
 00:02:54.388 --> 00:02:58.295
-starting point. Now imagine that the water
-rises just a little,
+现在想象水位再升高一点点，
+starting point. Now imagine that the water rises just a little,
 
 00:02:58.607 --> 00:03:00.596
+刚好越过孔的下沿。
 far enough to pass that lower edge.
 
 00:03:01.008 --> 00:03:03.266
+继续之前，先做两个预测。
 Make two predictions before we go on.
 
 00:03:03.678 --> 00:03:06.604
-How many separate loops will you see at
-the new water level?
+在新的水位上，你会看到几个分开的圈？
+How many separate loops will you see at the new water level?
 
 00:03:07.016 --> 00:03:10.113
-And how many connected pieces of wet
-surface will there be?
+浸湿的部分又有几个连通分支？
+And how many connected pieces of wet surface will there be?
 
 00:03:10.525 --> 00:03:15.028
-Try sketching both. Will the line split,
-will the wet surface split,
+试着都画出来。是水线分开，还是湿面分开？
+Try sketching both. Will the line split, will the wet surface split,
 
 00:03:15.425 --> 00:03:18.011
-will both split, or will neither one
-split?
+是两者都分开，还是都不分开？
+will both split, or will neither one split?
 
 00:03:23.533 --> 00:03:24.783
+现在有两个圈。
 There are two loops now.
 
 00:03:25.202 --> 00:03:27.063
+一个绕着左侧的管壁，
 One goes around the tube on the left,
 
 00:03:27.404 --> 00:03:29.549
-and the other goes around the tube on the
-right.
+另一个绕着右侧的管壁。
+and the other goes around the tube on the right.
 
 00:03:29.961 --> 00:03:33.895
-But choose a point on each loop and try to
-walk between them without getting
+两个圈上各选一点，能不能只沿着湿面从这点走到那点？
+But choose a point on each loop and try to walk between them without getting
 
 00:03:33.910 --> 00:03:37.901
-dry. Go down one side, walk along the
-bottom of the ring,
+沿一侧往下走，再沿着环的底部走，
+dry. Go down one side, walk along the bottom of the ring,
 
 00:03:38.199 --> 00:03:39.918
+从另一侧走上来。
 and come back up the other side.
 
-00:03:40.330 --> 00:03:41.097
-You can do it.
-
-00:03:41.509 --> 00:03:43.711
-The wet surface is still connected.
+00:03:40.330 --> 00:03:43.711
+走得通！湿面仍然连通。
+You can do it. The wet surface is still connected.
 
 00:03:44.122 --> 00:03:48.554
-In fact, it is an annulus, like the curved
-wall of a short cylinder with
+其实它是个圆环，就像一截两头敞开的圆柱的侧面。
+In fact, it is an annulus, like the curved wall of a short cylinder with
 
 00:03:48.568 --> 00:03:53.000
-both ends open. Those two open ends
-account for the two boundary loops.
+两端的开口，正好对应两条边界曲线。
+both ends open. Those two open ends account for the two boundary loops.
 
 00:03:54.133 --> 00:03:56.335
-Why did the first change happen right
-there?
+为什么最先在这里发生变化？
+Why did the first change happen right there?
 
 00:03:56.754 --> 00:04:00.276
-Put a fingertip at the lowest point on the
-inside rim of the hole.
+把指尖放在孔的内缘最低点。
+Put a fingertip at the lowest point on the inside rim of the hole.
 
 00:04:00.688 --> 00:04:02.691
+沿内缘往左右任一侧走，
 If you trace that rim to either side,
 
 00:04:03.061 --> 00:04:07.166
-you climb. If you move over the tube
-toward the front or the back,
+都是上坡。可沿管壁往前或往后走，
+you climb. If you move over the tube toward the front or the back,
 
 00:04:07.578 --> 00:04:09.666
+就是下坡。这是个鞍点。
 you descend. This is a saddle.
 
 00:04:10.078 --> 00:04:13.430
-Like the top of the sphere, it has a
-horizontal tangent plane.
+和球面顶点一样，这里的切平面是水平的。
+Like the top of the sphere, it has a horizontal tangent plane.
 
 00:04:13.842 --> 00:04:18.742
-Unlike the top, it has both higher and
-lower points arbitrarily close by.
+可这里和球顶不同，再小的邻域里也有更高和更低的点。
+Unlike the top, it has both higher and lower points arbitrarily close by.
 
 00:04:19.154 --> 00:04:23.245
-If you have met the graph of one variable
-squared minus another variable
+你也许见过这样的曲面，高度是两个变量的平方之差。
+If you have met the graph of one variable squared minus another variable
 
 00:04:23.260 --> 00:04:26.796
-squared, this is exactly the local picture
-to remember.
+记住它，这正是鞍点附近的样子。
+squared, this is exactly the local picture to remember.
 
 00:04:27.933 --> 00:04:30.547
-Here is a useful way to label the three
-pictures.
+这三种图像，可以这样做标记。
+Here is a useful way to label the three pictures.
 
 00:04:30.966 --> 00:04:35.114
-Near a minimum, the two squares in the
-local height formula both come with
+在极小点附近，高度函数的局部表达式里，
+Near a minimum, the two squares in the local height formula both come with
 
 00:04:35.128 --> 00:04:38.906
-plus signs. At the saddle, one sign is
-negative.
+两个平方项前都是正号。到了鞍点，其中一个是负号。
+plus signs. At the saddle, one sign is negative.
 
 00:04:39.318 --> 00:04:41.534
+在极大点附近，两个都是负号。
 Near a maximum, both are negative.
 
 00:04:41.946 --> 00:04:44.915
-The number of negative squares is called
-the index.
+这种局部形式中，负平方项的个数叫作指标。
+The number of negative squares is called the index.
 
 00:04:45.326 --> 00:04:48.352
-So on our surface the three possibilities
-are zero,
+所以在这个曲面上，指标可以是零、
+So on our surface the three possibilities are zero,
 
 00:04:48.736 --> 00:04:53.210
-one, and two. We are using the fact that
-each critical point here is
+一或二。这里我们用到了每个临界点都非退化这个条件，
+one, and two. We are using the fact that each critical point here is
 
 00:04:53.224 --> 00:04:56.562
-nondegenerate, meaning the Hessian there
-is invertible.
+也就是说，临界点处的黑塞矩阵可逆。
+nondegenerate, meaning the Hessian there is invertible.
 
-00:04:56.974 --> 00:05:00.994
-A smooth function with that property at
-every critical point is called a
-
-00:05:01.008 --> 00:05:01.903
-Morse function.
+00:04:56.974 --> 00:05:01.903
+如果光滑函数的所有临界点都非退化，就称它为莫尔斯函数。
+A smooth function with that property at every critical point is called a Morse function.
 
 00:05:03.033 --> 00:05:04.425
+回到水箱。
 Let us go back to the tank.
 
 00:05:04.844 --> 00:05:07.017
+现在水位升到环的一半了。
 The water is now halfway up the ring.
 
 00:05:07.429 --> 00:05:11.265
-This time watch the dry part as the water
-approaches the upper edge of the
+水位接近孔的上沿时，注意看还没浸湿的部分。
+This time watch the dry part as the water approaches the upper edge of the
 
 00:05:11.279 --> 00:05:16.108
-hole. Just above that edge, only a cap at
-the very top remains dry.
+一越过上沿，就只剩最顶上一小块是干的了。
+hole. Just above that edge, only a cap at the very top remains dry.
 
 00:05:16.520 --> 00:05:17.770
+它是什么形状？
 What shape is that cap?
 
 00:05:18.182 --> 00:05:22.955
-It is a disk, very much like our first
-little wet patch turned upside down.
+是个开圆盘，看起来很像把最初那小片湿面倒了过来。
+It is a disk, very much like our first little wet patch turned upside down.
 
 00:05:23.367 --> 00:05:24.901
+它的轮廓是一个圈。
 Its outline is one loop.
 
 00:05:25.313 --> 00:05:28.921
-So the two waterlines we saw a moment ago
-have joined into one.
+刚才的两条水线，现在合成了一条。
+So the two waterlines we saw a moment ago have joined into one.
 
 00:05:29.333 --> 00:05:32.969
-The wet surface is now a torus with an
-open disk removed.
+这时，湿面相当于一个去掉了开圆盘的环面。
+The wet surface is now a torus with an open disk removed.
 
 00:05:34.100 --> 00:05:35.350
+这里有个陷阱。
 Here is a small trap.
 
 00:05:35.769 --> 00:05:38.397
-Suppose I showed you just one loop of
-waterline,
+假设我只给你看一圈水线，
+Suppose I showed you just one loop of waterline,
 
 00:05:38.681 --> 00:05:39.874
+其他都遮住。
 with everything else hidden.
 
 00:05:40.286 --> 00:05:42.502
-Could you tell whether the wet surface was
-a disk?
+你能判断湿面是不是圆盘吗？
+Could you tell whether the wet surface was a disk?
 
 00:05:42.914 --> 00:05:46.238
-Think about the two pictures on either
-side of our experiment.
+对比一下实验开始和快结束时的画面。
+Think about the two pictures on either side of our experiment.
 
 00:05:46.649 --> 00:05:49.434
-Near the bottom we had one loop
-surrounding a disk.
+靠近底部时，一圈水线围着一个圆盘。
+Near the bottom we had one loop surrounding a disk.
 
 00:05:49.846 --> 00:05:53.098
-Near the top we have one loop surrounding
-the last dry cap,
+靠近顶部时，一圈水线围着最后那块干的地方，
+Near the top we have one loop surrounding the last dry cap,
 
 00:05:53.539 --> 00:05:55.996
+几乎整个环面都浸湿了。
 and practically the entire torus is wet.
 
 00:05:56.408 --> 00:05:58.695
+只看边界，看不出这个区别。
 The boundary alone misses that difference.
 
 00:05:59.107 --> 00:06:03.880
-When the water finally passes the maximum,
-the last cap fills in and there
+当水位终于越过最高点，最后那块也浸湿了，
+When the water finally passes the maximum, the last cap fills in and there
 
 00:06:03.894 --> 00:06:05.797
+水线就完全消失了。
 is no waterline left at all.
 
 00:06:06.933 --> 00:06:08.922
+回到最初的问题。
 Now answer the question we started with.
 
 00:06:09.341 --> 00:06:12.522
-Where would you spend your time if you
-could take only a few measurements?
+如果只能测几次，你会把时间花在哪儿？
+Where would you spend your time if you could take only a few measurements?
 
 00:06:12.934 --> 00:06:15.946
-I would look just below and just above
-each critical height.
+我会在每个临界高度略低和略高处各看一次。
+I would look just below and just above each critical height.
 
 00:06:16.358 --> 00:06:19.355
-In the five open ranges that these four
-heights separate,
+去掉这四个高度，数轴就分成五个开区间。
+In the five open ranges that these four heights separate,
 
-00:06:19.738 --> 00:06:23.275
-the loop counts are zero, one, two, one,
+00:06:19.738 --> 00:06:24.241
+从低到高，水线的圈数依次是零、一、二、一、零。
+the loop counts are zero, one, two, one, and zero.
 
-00:06:23.645 --> 00:06:26.457
-and zero. At the precise height of a
-saddle,
+00:06:24.653 --> 00:06:26.457
+水位恰好达到鞍点时，
+At the precise height of a saddle,
 
 00:06:26.770 --> 00:06:31.187
-the waterline pinches. That is why our
-count compares nearby levels on the
+水线会在一点挤到一起，所以才要比较鞍点上下的邻近水位。
+the waterline pinches. That is why our count compares nearby levels on the
 
 00:06:31.202 --> 00:06:35.520
-two sides. The four critical heights are
-features of this example.
+要注意，这四个临界高度是这个例子的特点。
+two sides. The four critical heights are features of this example.
 
 00:06:35.932 --> 00:06:40.136
-Change the surface or the height function,
-and the list can change.
+换个曲面或高度函数，临界高度的个数和取值都可能变。
+Change the surface or the height function, and the list can change.
 
 00:06:41.267 --> 00:06:43.568
-So why can we skip all those other
-heights?
+那为什么其余高度可以跳过呢？
+So why can we skip all those other heights?
 
 00:06:43.986 --> 00:06:46.842
-Here is the first Morse theorem in the
-setting we need.
+这里就要用到莫尔斯第一定理。
+Here is the first Morse theorem in the setting we need.
 
 00:06:47.254 --> 00:06:49.328
+取一个莫尔斯函数和两个高度。
 Take a Morse function and two heights.
 
 00:06:49.739 --> 00:06:52.083
-Assume the part of the surface between
-them,
+看曲面夹在这两个高度之间的部分，
+Assume the part of the surface between them,
 
 00:06:52.410 --> 00:06:54.853
+把两端也算上，假设这部分是紧的。
 including both ends, is compact.
 
 00:06:55.265 --> 00:06:58.376
-If the entire interval contains no
-critical value,
+如果整个闭区间里没有临界值，
+If the entire interval contains no critical value,
 
 00:06:58.702 --> 00:07:01.657
-the sublevel sets at its two ends are
-diffeomorphic.
+那么两端对应的次水平集微分同胚。
+the sublevel sets at its two ends are diffeomorphic.
 
 00:07:02.069 --> 00:07:06.160
-In other words, there is a smooth way to
-match the two regions point for
+换句话说，这两个区域之间有一个光滑的一一对应，
+In other words, there is a smooth way to match the two regions point for
 
 00:07:06.174 --> 00:07:08.319
+它的逆映射也光滑。
 point, with a smooth inverse.
 
 00:07:08.731 --> 00:07:10.705
+两者的面积可能相差很大。
 Their areas can be quite different.
 
 00:07:11.117 --> 00:07:14.867
-It is their smooth structure that survives
-the change in water level.
+水位变了，保留下来的是它们的光滑结构。
+It is their smooth structure that survives the change in water level.
 
 00:07:16.000 --> 00:07:20.631
-Now take a compact band containing exactly
-one critical point of our Morse
+再取一个紧的带状区域，里面恰有这个函数的一个临界点，
+Now take a compact band containing exactly one critical point of our Morse
 
 00:07:20.645 --> 00:07:23.798
-function, with its height strictly between
-the two ends.
+且它的高度严格介于两端的高度之间。
+function, with its height strictly between the two ends.
 
 00:07:24.217 --> 00:07:28.393
-The second Morse theorem describes the
-change by attaching a handle whose
+莫尔斯第二定理把这种变化描述为附加一个把手，
+The second Morse theorem describes the change by attaching a handle whose
 
 00:07:28.422 --> 00:07:30.524
+把手和临界点的指标相同。
 index is the index of that point.
 
 00:07:30.936 --> 00:07:34.402
-For a saddle on a surface, picture a
-rectangular strip.
+对曲面上的鞍点，可以把把手想成一条矩形带。
+For a saddle on a surface, picture a rectangular strip.
 
 00:07:34.814 --> 00:07:39.231
-Glue two opposite short ends of the strip
-to small arcs of the old boundary.
+把带子的两条短边分别粘到原来边界上的两小段弧上。
+Glue two opposite short ends of the strip to small arcs of the old boundary.
 
 00:07:39.643 --> 00:07:42.257
-The long sides become part of the new
-boundary.
+两条长边就成了新边界的一部分。
+The long sides become part of the new boundary.
 
 00:07:42.669 --> 00:07:46.277
-You can see why it matters exactly where
-those short ends land.
+现在你能看出，两条短边粘在哪里很重要。
+You can see why it matters exactly where those short ends land.
 
 00:07:46.689 --> 00:07:50.098
-Keep this strip in mind as we revisit the
-two saddles.
+记住这条带子，再来看两个鞍点。
+Keep this strip in mind as we revisit the two saddles.
 
 00:07:51.233 --> 00:07:55.239
-For the lower saddle, both ends of the
-strip land on the same boundary
+在下鞍点处，带子的两端都粘在圆盘的边界上，
+For the lower saddle, both ends of the strip land on the same boundary
 
 00:07:55.253 --> 00:07:56.347
+就在同一圈上。
 circle of the disk.
 
 00:07:56.766 --> 00:08:01.112
-In this example the strip is untwisted,
-and the result is the annulus we
+这里的带子没有扭转，粘好就得到刚才看到的圆环。
+In this example the strip is untwisted, and the result is the annulus we
 
 00:08:01.126 --> 00:08:06.198
-saw. For the upper saddle, the ends land
-on two different boundary circles.
+到了上鞍点，带子的两端分别粘在两个不同的边界圈上。
+saw. For the upper saddle, the ends land on two different boundary circles.
 
 00:08:06.610 --> 00:08:09.351
-Attaching the strip joins those circles
-into one.
+接上带子，两个圈就连成了一个。
+Attaching the strip joins those circles into one.
 
 00:08:09.763 --> 00:08:12.362
-Finally a disk caps the remaining
-boundary.
+最后，用一个圆盘封住剩下的边界。
+Finally a disk caps the remaining boundary.
 
 00:08:12.774 --> 00:08:14.876
+一个圆盘、两条带子、一个盖子，
 We have recovered the torus from a disk,
 
 00:08:15.033 --> 00:08:16.652
+就还原出了环面。
 two strips, and a cap.
 
 00:08:17.064 --> 00:08:18.911
+这就是莫尔斯理论的魅力。
 That is the appeal of Morse theory.
 
-00:08:19.322 --> 00:08:23.115
-Local information from calculus tells us
-where to look for the steps in a
-
-00:08:23.129 --> 00:08:24.308
-global construction.
+00:08:19.322 --> 00:08:24.308
+微积分给出的局部信息，能指引我们一步步构造出整体。
+Local information from calculus tells us where to look for the steps in a global construction.

@@ -1,387 +1,409 @@
 WEBVTT
 
 00:00:04.100 --> 00:00:05.620
+换个实验。
 Now change the experiment.
 
 00:00:06.039 --> 00:00:10.328
-Keep the sphere, put away the rod, and
-imagine drawing a weather map.
+保留球面，拿走摆杆。现在来画一张天气图。
+Keep the sphere, put away the rod, and imagine drawing a weather map.
 
 00:00:10.740 --> 00:00:13.808
-At each point, measure the horizontal wind
-at noon.
+正午时，测量球面上每一点的水平风。
+At each point, measure the horizontal wind at noon.
 
 00:00:14.220 --> 00:00:18.084
-There's one reading at each location, all
-taken at the same instant.
+每个地点都有一个读数，测量时刻都相同。
+There's one reading at each location, all taken at the same instant.
 
 00:00:18.496 --> 00:00:20.925
-Draw an arrow in the direction of the
-wind,
+顺着风吹的方向画个箭头，
+Draw an arrow in the direction of the wind,
 
 00:00:21.181 --> 00:00:23.226
+箭头长度与风速成正比。
 with its length proportional to the speed.
 
 00:00:23.638 --> 00:00:25.726
+无风处就用零向量表示。
 A calm spot gets the zero vector.
 
 00:00:26.138 --> 00:00:27.544
+有什么变化？
 Notice what we've changed.
 
 00:00:27.956 --> 00:00:31.720
-With the pendulum we were collecting all
-possible velocities at each
+研究球摆时，我们考虑每个位置上所有可能的速度。
+With the pendulum we were collecting all possible velocities at each
 
 00:00:31.735 --> 00:00:35.399
-position. A wind map picks just one vector
-at each point.
+而在风场图上，每一点只选一个向量。
+position. A wind map picks just one vector at each point.
 
 00:00:35.811 --> 00:00:38.453
-This is what we mean by a tangent vector
-field.
+这就是我们所说的切向量场。
+This is what we mean by a tangent vector field.
 
 00:00:39.600 --> 00:00:41.986
+我们仔细想想什么叫“水平”。
 The word horizontal deserves a moment.
 
 00:00:42.405 --> 00:00:46.965
-For someone standing on a sphere,
-horizontal means perpendicular to the
+站在球面上，水平方向就是与该点的半径垂直的方向。
+For someone standing on a sphere, horizontal means perpendicular to the
 
 00:00:46.979 --> 00:00:51.780
-local radius. A direction that's
-horizontal at the equator can point
+一个在赤道上水平的方向，到了北极，
+local radius. A direction that's horizontal at the equator can point
 
 00:00:51.794 --> 00:00:53.300
+可能就竖直朝上了。
 straight up at the north pole.
 
 00:00:53.712 --> 00:00:57.007
-You might be tempted to draw the same long
-arrow everywhere,
+你也许想在每个地方都画同样的长箭头，
+You might be tempted to draw the same long arrow everywhere,
 
 00:00:57.434 --> 00:00:59.238
+全都指向天花板。
 all pointing toward the top of the room.
 
 00:00:59.649 --> 00:01:03.754
-That gives a beautifully uniform
-collection of arrows in three-dimensional
+在三维空间里，这些箭头看起来整齐划一。
+That gives a beautifully uniform collection of arrows in three-dimensional
 
 00:01:03.769 --> 00:01:07.576
-space. The trouble is that some of them
-stick out of the surface.
+可问题是，有些箭头会指向球面外。
+space. The trouble is that some of them stick out of the surface.
 
-00:01:07.988 --> 00:01:12.206
-Our wind has to stay tangent, even on the
-far side of the globe where we
-
-00:01:12.220 --> 00:01:12.973
-can't see it.
+00:01:07.988 --> 00:01:12.973
+风必须始终与球面相切。即使在看不见的球面背侧，也一样。
+Our wind has to stay tangent, even on the far side of the globe where we can't see it.
 
 00:01:14.133 --> 00:01:15.454
+还有一个条件。
 There's one more condition.
 
 00:01:15.873 --> 00:01:20.234
-If I walk a very short distance, I want
-the wind vector to change by very
+如果我只走了很短一段路，风向量的变化也应当很小。
+If I walk a very short distance, I want the wind vector to change by very
 
 00:01:20.248 --> 00:01:22.421
+这就叫连续性。
 little. We call that continuity.
 
 00:01:22.833 --> 00:01:25.106
+想象你跨过地图上的一条接缝。
 Picture walking across a seam on a map.
 
 00:01:25.518 --> 00:01:29.694
-If the arrows suddenly flip from a strong
-east wind to a strong west wind,
+如果箭头突然反向，强劲的东风一下子变成强劲的西风，
+If the arrows suddenly flip from a strong east wind to a strong west wind,
 
 00:01:29.950 --> 00:01:31.526
+就不满足这个条件。
 the map fails this condition.
 
 00:01:31.938 --> 00:01:36.186
-But if the wind dies away to zero first
-and then builds up in the opposite
+但如果风先渐渐停下，再沿相反方向逐渐增强，
+But if the wind dies away to zero first and then builds up in the opposite
 
 00:01:36.200 --> 00:01:39.098
-direction, the vectors can change
-continuously.
+风向量就可能连续变化。
+direction, the vectors can change continuously.
 
 00:01:39.510 --> 00:01:41.058
+这个区别很重要。
 That's a useful distinction.
 
 00:01:41.470 --> 00:01:46.186
-A zero vector has no preferred direction,
-but it still fits perfectly well
+零向量没有确定的方向，但完全可以是
+A zero vector has no preferred direction, but it still fits perfectly well
 
 00:01:46.200 --> 00:01:47.620
+连续向量场的一部分。
 into a continuous field.
 
 00:01:48.767 --> 00:01:51.423
-Let's try to design a wind with no calm
-spots.
+我们试着设计一个处处有风的风场。
+Let's try to design a wind with no calm spots.
 
 00:01:51.842 --> 00:01:54.839
-Give the globe a steady spin about a
-vertical axis.
+让球体绕竖直轴匀速转动。
+Give the globe a steady spin about a vertical axis.
 
 00:01:55.251 --> 00:01:59.413
-Imagine painting a small dot at the
-equator and another much closer to the
+想象在赤道上标一个点，再在北极附近标一个点。
+Imagine painting a small dot at the equator and another much closer to the
 
 00:01:59.427 --> 00:02:03.844
-north pole. During one revolution, each
-dot travels once around its own
+球体每转一圈，两个点都沿各自的圆周走完一圈。
+north pole. During one revolution, each dot travels once around its own
 
 00:02:03.859 --> 00:02:08.276
-circle. They finish at the same time, but
-the equatorial dot has much
+两点同时走完，但赤道上的点走得远得多。
+circle. They finish at the same time, but the equatorial dot has much
 
 00:02:08.291 --> 00:02:11.842
-farther to go. So which velocity arrow
-should be longer?
+那么，哪个点的速度箭头应该更长？
+farther to go. So which velocity arrow should be longer?
 
 00:02:12.254 --> 00:02:13.404
+赤道上的点。
 The one at the equator.
 
 00:02:13.816 --> 00:02:16.998
-Moving toward the axis, the circles get
-smaller,
+越靠近转轴，绕行的圆就越小，
+Moving toward the axis, the circles get smaller,
 
 00:02:17.339 --> 00:02:18.617
+箭头也越短。
 and the arrows get shorter.
 
 00:02:19.029 --> 00:02:23.063
-Think about the difference between angular
-speed and distance traveled per
+想想角速度和每秒走过的距离有什么区别。
+Think about the difference between angular speed and distance traveled per
 
 00:02:23.078 --> 00:02:26.657
-second. Keep following that pattern all
-the way to the pole.
+照这个规律，一直看到极点。
+second. Keep following that pattern all the way to the pole.
 
 00:02:27.800 --> 00:02:30.371
-The two points on the axis don't move at
-all.
+落在转轴上的两点一动不动。
+The two points on the axis don't move at all.
 
 00:02:30.790 --> 00:02:33.972
-We've made a continuous tangent field with
-two zeros.
+这样就得到了有两个零点的连续切向量场。
+We've made a continuous tangent field with two zeros.
 
 00:02:34.384 --> 00:02:37.722
-A natural objection is that we chose the
-poles ourselves.
+你可能会说，两极是我们自己选的。
+A natural objection is that we chose the poles ourselves.
 
 00:02:38.134 --> 00:02:41.784
-There was nothing special about the
-vertical direction in the original
+在原来的问题里，竖直方向并没有什么特别。
+There was nothing special about the vertical direction in the original
 
 00:02:41.798 --> 00:02:45.662
-problem. So let's loosen the axis and tip
-it to one side,
+那就松开转轴，把它往一侧倾斜，
+problem. So let's loosen the axis and tip it to one side,
 
 00:02:46.074 --> 00:02:49.100
-keeping the globe spinning steadily about
-the new axis.
+让球体绕新轴继续匀速转动。
+keeping the globe spinning steadily about the new axis.
 
 00:02:49.511 --> 00:02:53.489
-Before we do that, decide where you expect
-the calm spots to go.
+动手之前，先猜猜无风点会移到哪里。
+Before we do that, decide where you expect the calm spots to go.
 
 00:02:53.901 --> 00:02:56.855
-Can tilting the axis make every single
-arrow nonzero,
+把转轴倾斜，就能让所有向量都非零吗？
+Can tilting the axis make every single arrow nonzero,
 
 00:02:57.296 --> 00:02:59.199
+还是会有些点不动？
 or will some points still be at rest?
 
 00:02:59.611 --> 00:03:01.372
+把你的猜想标在球面上。
 Mark your prediction on the sphere.
 
 00:03:06.933 --> 00:03:08.482
+看原来的北极。
 Look at the old north pole.
 
 00:03:08.900 --> 00:03:12.253
-It now travels around a circle, so the
-wind there has picked up.
+它现在沿圆周运动，那里起风了。
+It now travels around a circle, so the wind there has picked up.
 
 00:03:12.665 --> 00:03:16.684
-Meanwhile, the tilted axis meets the
-sphere at two new points.
+与此同时，倾斜后的转轴与球面交于两个新的点。
+Meanwhile, the tilted axis meets the sphere at two new points.
 
 00:03:17.096 --> 00:03:18.744
+这就是新的无风点。
 Those are our new calm spots.
 
 00:03:19.156 --> 00:03:21.088
+我们改变了零点的位置，
 We've managed to move the zeros.
 
 00:03:21.500 --> 00:03:23.275
+却没能消除它们。
 We haven't managed to get rid of them.
 
 00:03:23.687 --> 00:03:26.486
-How much can we conclude from this little
-experiment?
+这个小实验究竟能说明什么？
+How much can we conclude from this little experiment?
 
 00:03:26.898 --> 00:03:29.696
-We've tried winds made by spinning a rigid
-sphere.
+我们只试了刚性球体旋转时产生的风场。
+We've tried winds made by spinning a rigid sphere.
 
 00:03:30.108 --> 00:03:32.409
+真实的风场要灵活得多。
 Real wind maps are much more flexible.
 
 00:03:32.821 --> 00:03:36.060
-They can speed up in one region, slow down
-in another,
+风在一处加速，在另一处减速，
+They can speed up in one region, slow down in another,
 
 00:03:36.386 --> 00:03:37.452
+还会绕过风暴。
 and bend around a storm.
 
 00:03:37.864 --> 00:03:39.980
+设计得再巧妙些，能成功吗？
 Could a more ingenious design succeed?
 
 00:03:41.133 --> 00:03:42.710
+奇妙的结论来了。
 Here's the remarkable result.
 
 00:03:43.129 --> 00:03:47.234
-Every continuous tangent vector field on
-the two-dimensional sphere vanishes
+二维球面上的每个连续切向量场都至少有一个零点。
+Every continuous tangent vector field on the two-dimensional sphere vanishes
 
 00:03:47.248 --> 00:03:50.629
-somewhere. This is often called the hairy
-ball theorem.
+这就是常说的毛球定理。
+somewhere. This is often called the hairy ball theorem.
 
 00:03:51.041 --> 00:03:55.132
-Think of trying to comb a ball covered in
-hair so that each hair lies flat
+想象给一个毛球梳毛，让每根毛都平贴着球面。
+Think of trying to comb a ball covered in hair so that each hair lies flat
 
 00:03:55.146 --> 00:03:58.711
-along the surface. If every hair gave us a
-well-defined,
+如果每根毛都对应一个确定的非零切向量，
+along the surface. If every hair gave us a well-defined,
 
 00:03:58.995 --> 00:04:03.299
-nonzero tangent direction, and the
-directions varied continuously,
+而且这些向量的方向连续变化，
+nonzero tangent direction, and the directions varied continuously,
 
 00:04:03.626 --> 00:04:06.623
-we would have exactly the wind map we've
-been trying to make.
+那就能构造出我们一直想要的风场。
+we would have exactly the wind map we've been trying to make.
 
 00:04:07.035 --> 00:04:08.825
+定理说，这做不到。
 The theorem says we can't do it.
 
 00:04:09.237 --> 00:04:13.214
-However elaborate the pattern, somewhere
-the requirements have to give way.
+无论梳出的图案多精巧，总有地方无法满足全部要求。
+However elaborate the pattern, somewhere the requirements have to give way.
 
 00:04:13.626 --> 00:04:17.063
-For a continuous tangent wind, that means
-zero speed.
+如果风场连续且与球面相切，就必有一处风速为零。
+For a continuous tangent wind, that means zero speed.
 
 00:04:18.200 --> 00:04:22.774
-Suppose a classmate writes down that every
-wind map on a sphere has exactly
+假设有同学写道，球面上的风场都恰好有两个无风点。
+Suppose a classmate writes down that every wind map on a sphere has exactly
 
 00:04:22.788 --> 00:04:25.906
-two calm spots. Where did that number come
-from?
+这“两个”是从哪儿来的？
+two calm spots. Where did that number come from?
 
 00:04:26.318 --> 00:04:27.965
+来自刚才的旋转图。
 The picture of the spinning globe.
 
 00:04:28.377 --> 00:04:31.374
-The theorem itself only promises at least
-one.
+定理本身只保证至少有一个。
+The theorem itself only promises at least one.
 
 00:04:31.786 --> 00:04:34.627
-To see how much freedom the word somewhere
-leaves us,
+“某处”给我们留了多大余地？
+To see how much freedom the word somewhere leaves us,
 
 00:04:34.854 --> 00:04:39.201
-imagine gradually slowing the rotating
-wind as it approaches the equator
+想象在旋转风场中，越靠近赤道，风速就越低。
+imagine gradually slowing the rotating wind as it approaches the equator
 
 00:04:39.215 --> 00:04:43.604
-from either side. Let its speed fall all
-the way to zero along the equator.
+从南北两侧靠近都是如此，直到赤道上处处风速为零。
+from either side. Let its speed fall all the way to zero along the equator.
 
 00:04:44.016 --> 00:04:47.667
-Now we have a whole circle of calm points
-as well as the two poles.
+现在除了两极，还有整整一圈无风点。
+Now we have a whole circle of calm points as well as the two poles.
 
 00:04:48.079 --> 00:04:51.715
-We've changed the speed continuously while
-keeping the arrows tangent.
+风速连续变化，箭头也始终与球面相切。
+We've changed the speed continuously while keeping the arrows tangent.
 
 00:04:52.867 --> 00:04:56.674
-Now suppose you download wind measurements
-from a thousand weather stations.
+现在，假设你下载了一千个气象站的风速数据。
+Now suppose you download wind measurements from a thousand weather stations.
 
 00:04:57.092 --> 00:04:59.649
+每个站测得的风速都大于零。
 Every station reports a positive speed.
 
 00:05:00.061 --> 00:05:02.902
-Has the theorem just failed an
-experimental test?
+这是不是说实验推翻了定理？
+Has the theorem just failed an experimental test?
 
 00:05:03.314 --> 00:05:05.899
-Take a moment to separate the data from
-the model.
+先把观测数据和数学模型分开来看。
+Take a moment to separate the data from the model.
 
 00:05:06.311 --> 00:05:09.678
-Imagine plotting each reading as a single
-dot on a globe.
+想象把每个读数都标成地球仪上的一个点。
+Imagine plotting each reading as a single dot on a globe.
 
 00:05:10.089 --> 00:05:14.109
-The stations tell us what happens at a
-thousand individual locations.
+这些气象站只告诉我们一千个地点各自的情况。
+The stations tell us what happens at a thousand individual locations.
 
 00:05:14.521 --> 00:05:18.555
-The theorem concerns a continuous field
-defined at every point of the
+而定理讨论的是定义在球面上每一点的连续向量场。
+The theorem concerns a continuous field defined at every point of the
 
 00:05:18.570 --> 00:05:21.836
-sphere. A calm point might lie between
-stations.
+无风点可能恰好在气象站之间。
+sphere. A calm point might lie between stations.
 
 00:05:22.248 --> 00:05:25.061
-And if the instrument also measures
-vertical motion,
+如果仪器还测量了竖直方向的运动，
+And if the instrument also measures vertical motion,
 
 00:05:25.430 --> 00:05:27.390
-you're looking at a different kind of
-vector.
+测到的就是另一类向量。
+you're looking at a different kind of vector.
 
-00:05:27.802 --> 00:05:31.808
-Before using the result, we have to know
-what was measured and where the
-
-00:05:31.822 --> 00:05:32.902
-model applies.
+00:05:27.802 --> 00:05:32.902
+应用定理前，先弄清测的是什么，还要看模型适用于哪里。
+Before using the result, we have to know what was measured and where the model applies.
 
 00:05:34.033 --> 00:05:37.229
-Let's keep the idea of motion and change
-what we record.
+我们继续研究运动，换一种记录方式。
+Let's keep the idea of motion and change what we record.
 
 00:05:37.648 --> 00:05:42.222
-So far, an arrow has told us how fast a
-point is moving at one instant.
+刚才，箭头告诉我们一个点在某个瞬间运动得多快。
+So far, an arrow has told us how fast a point is moving at one instant.
 
 00:05:42.634 --> 00:05:46.512
-Now take two photographs, one before a
-movement and one after.
+现在拍两张照片，运动前后各一张。
+Now take two photographs, one before a movement and one after.
 
 00:05:46.924 --> 00:05:50.986
-Pick a marked point in the first
-photograph and find its destination in the
+在第一张照片中选一个标记点，在第二张里找到它的去处。
+Pick a marked point in the first photograph and find its destination in the
 
 00:05:51.000 --> 00:05:54.637
-second. The new record pairs a point with
-another point.
+这样记录下来的是一对点。
+second. The new record pairs a point with another point.
 
 00:05:55.049 --> 00:05:58.685
-We're going to ask whether any point ends
-up exactly where it began.
+我们要问，有没有哪个点最后恰好回到原来的位置？
+We're going to ask whether any point ends up exactly where it began.
 
 00:05:59.097 --> 00:06:01.938
-To make the question concrete, start with
-a hoop,
+举个具体的例子，先看一个圆周，
+To make the question concrete, start with a hoop,
 
 00:06:02.378 --> 00:06:05.375
-and then imagine filling in the entire
-disk inside it.
+再把它围住的区域填满，得到闭圆盘。
+and then imagine filling in the entire disk inside it.

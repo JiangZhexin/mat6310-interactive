@@ -7,11 +7,11 @@
   <title>What Shape Forces · MAT6310 Differential Topology</title>
   <meta name="description" content="An interactive lecture on tangent fields, fixed points and Morse theory. Follow the animations, test your predictions and save notes at a moment in the lecture.">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?cc=zh-en-1">
   <link rel="stylesheet" href="labs.css">
-  <script defer src="course.js"></script>
+  <script defer src="course.js?cc=zh-en-1"></script>
   <script defer src="labs.js"></script>
-  <script defer src="app.js"></script>
+  <script defer src="app.js?cc=zh-en-1"></script>
 </head>
 <body>
 <svg class="icon-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -58,7 +58,7 @@
     <div class="workspace">
       <section class="stage" aria-label="Lecture video and transcript">
         <div class="theatre" id="theatre">
-          <video id="player" playsinline controls preload="metadata" aria-label="Lecture video with English subtitles"></video>
+          <video id="player" playsinline controls preload="metadata" aria-label="Lecture with Chinese and English subtitles and synthetic English narration by Andrew"></video>
           <button type="button" id="play-intro" class="start-button" aria-label="Play lecture"><svg class="icon"><use href="#i-play"/></svg></button>
           <div class="video-problem" id="video-problem" hidden>
             <b>This chapter could not load.</b>
@@ -76,9 +76,9 @@
             <button type="button" class="btn plain" id="script-toggle" aria-controls="transcript" aria-expanded="false"><svg class="icon"><use href="#i-script"/></svg>Transcript</button>
           </div>
         </div>
-        <section class="transcript" id="transcript" hidden aria-label="Chapter transcript">
+        <section class="transcript" id="transcript" hidden aria-label="Chinese and English chapter transcript">
           <div class="search-row">
-            <label><svg class="icon"><use href="#i-search"/></svg><input type="search" id="search" placeholder="Search this chapter" aria-label="Search this chapter"></label>
+            <label><svg class="icon"><use href="#i-search"/></svg><input type="search" id="search" placeholder="Search 中文 / English" aria-label="Search this chapter in Chinese or English"></label>
             <button type="button" class="text-btn" id="follow">Follow video</button>
           </div>
           <div id="cue-list" class="cue-list" tabindex="0" aria-label="Select a line to play from that point"></div>
@@ -122,7 +122,7 @@
     </div>
     <footer>
       <div><b>MAT6310</b> <span>Based on Prof. Houyong’s lectures, with notes by Jiang Zhexin.</span></div>
-      <span>English subtitles · Synthetic narration by Andrew</span>
+      <span>Chinese and English subtitles · Synthetic English narration by Andrew</span>
     </footer>
   </div>
 </main>

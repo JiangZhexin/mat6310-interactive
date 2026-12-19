@@ -1,481 +1,509 @@
 WEBVTT
 
 00:00:04.100 --> 00:00:06.813
-On the sphere, we gave each point a
-velocity.
+刚才，球面上每个点都有一个指定的速度。
+On the sphere, we gave each point a velocity.
 
 00:00:07.232 --> 00:00:08.780
+现在换个实验。
 Let's change the experiment.
 
 00:00:09.192 --> 00:00:11.664
+这次，给每个点指定一个终点。
 This time, give each point a destination.
 
 00:00:12.076 --> 00:00:16.152
-A point whose destination is its own
-starting position is called a fixed
+如果一个点的终点就是它自己，就称它为不动点。
+A point whose destination is its own starting position is called a fixed
 
 00:00:16.166 --> 00:00:20.470
-point. Imagine a thin circular hoop with
-little ink marks all around it.
+想象一个细圆环，沿着它点了一圈墨点。
+point. Imagine a thin circular hoop with little ink marks all around it.
 
 00:00:20.882 --> 00:00:23.169
-Turn it through ninety degrees about its
-center.
+把它绕圆心旋转九十度。
+Turn it through ninety degrees about its center.
 
 00:00:23.581 --> 00:00:25.982
-Now fill in the hoop to make a closed
-disk,
+现在填满圆环内部，得到一个闭圆盘。
+Now fill in the hoop to make a closed disk,
 
 00:00:26.380 --> 00:00:29.348
-mark the whole disk, and give it the very
-same turn.
+在整个圆盘上点满墨点，再照样转一次。
+mark the whole disk, and give it the very same turn.
 
 00:00:29.760 --> 00:00:31.380
+盯住每个墨点。
 Track the individual marks.
 
 00:00:31.792 --> 00:00:33.865
+这两个映射中，哪个有不动点？
 Which of these two maps has a fixed point?
 
 00:00:34.277 --> 00:00:36.820
-The turn of the circle, the turn of the
-disk,
+是圆周的旋转，还是圆盘的旋转？
+The turn of the circle, the turn of the disk,
 
 00:00:37.246 --> 00:00:38.624
+都有，还是都没有？
 both, or neither?
 
 00:00:44.167 --> 00:00:46.539
-Only the turn of the disk has a fixed
-point.
+只有圆盘的旋转有不动点。
+Only the turn of the disk has a fixed point.
 
 00:00:46.958 --> 00:00:49.117
-Look at the mark on the far right of the
-hoop.
+看圆环最右边的墨点。
+Look at the mark on the far right of the hoop.
 
 00:00:49.529 --> 00:00:53.009
-After a counterclockwise quarter turn, it
-sits at the top.
+逆时针转四分之一圈，它就到了最上方。
+After a counterclockwise quarter turn, it sits at the top.
 
 00:00:53.421 --> 00:00:56.304
-Every mark around the rim has changed its
-address,
+圆周上每个墨点都换了位置，
+Every mark around the rim has changed its address,
 
 00:00:56.645 --> 00:00:59.514
-even though the outline looks exactly as
-it did before.
+尽管整个轮廓看上去一模一样。
+even though the outline looks exactly as it did before.
 
 00:00:59.926 --> 00:01:02.171
-You might want to nominate the center of
-the hoop.
+你可能会想到圆心。
+You might want to nominate the center of the hoop.
 
 00:01:02.583 --> 00:01:04.117
+妙就妙在这里。
 There's a lovely catch here.
 
 00:01:04.529 --> 00:01:06.546
+圆心不在圆周上。
 The center isn't a point of the circle.
 
 00:01:06.958 --> 00:01:10.622
-Fill in the disk, and the center becomes
-an eligible candidate.
+把内部填满，圆心才有资格成为不动点。
+Fill in the disk, and the center becomes an eligible candidate.
 
-00:01:11.034 --> 00:01:15.509
-Under this rotation it stays put, while
-every other point travels along a
-
-00:01:15.523 --> 00:01:16.503
-circular arc.
+00:01:11.034 --> 00:01:16.503
+这次旋转中，圆心原地不动，其他点都走过一段圆弧。
+Under this rotation it stays put, while every other point travels along a circular arc.
 
 00:01:17.633 --> 00:01:20.048
-Perhaps the center has some special
-privilege.
+难道圆心有什么特权？
+Perhaps the center has some special privilege.
 
 00:01:20.467 --> 00:01:22.910
-Let's put that idea under a little
-pressure.
+我们来检验一下这个想法。
+Let's put that idea under a little pressure.
 
 00:01:23.322 --> 00:01:26.518
-Pick a target inside the disk, well away
-from the center.
+在圆盘内部选个离圆心远些的目标点。
+Pick a target inside the disk, well away from the center.
 
 00:01:26.930 --> 00:01:30.126
-Use this same target when you assign every
-destination.
+给所有点指定终点时，都用同一个目标点。
+Use this same target when you assign every destination.
 
 00:01:30.538 --> 00:01:34.359
-For any starting point, draw the straight
-segment from that point to the
+从任意一个起点出发，画一条线段连到目标点。
+For any starting point, draw the straight segment from that point to the
 
 00:01:34.373 --> 00:01:37.967
-target. The destination is the midpoint of
-this segment.
+这条线段的中点就是终点。
+target. The destination is the midpoint of this segment.
 
 00:01:38.379 --> 00:01:40.794
+对整个圆盘应用一次这条规则，
 Apply the rule once to the entire disk,
 
 00:01:40.992 --> 00:01:45.311
-including its rim. Before the picture
-changes, make two predictions.
+边界也包括在内。画面变化前，先做两个预测。
+including its rim. Before the picture changes, make two predictions.
 
 00:01:45.722 --> 00:01:47.242
+圆心会移到哪儿？
 Where does the old center land?
 
 00:01:47.654 --> 00:01:51.703
-And which starting point, if any, is
-already at its own destination?
+有没有哪个点恰好就在自己的终点上？是哪一个？
+And which starting point, if any, is already at its own destination?
 
 00:01:57.233 --> 00:02:00.529
-The center lands halfway between the
-center and the target.
+圆心会移到它与目标点连线的中点。
+The center lands halfway between the center and the target.
 
 00:02:00.948 --> 00:02:02.780
+目标点本身不动。
 The target itself stays put.
 
 00:02:03.192 --> 00:02:07.709
-Its segment has length zero, so its
-midpoint is exactly where it started.
+它对应的线段长度为零，中点就在原处。
+Its segment has length zero, so its midpoint is exactly where it started.
 
 00:02:08.121 --> 00:02:11.388
-Every other point takes a positive step
-toward the target.
+其他点都朝目标点移动了一段非零距离。
+Every other point takes a positive step toward the target.
 
 00:02:11.800 --> 00:02:15.635
-Imagine choosing a different target and
-running the experiment again.
+换个目标点，再做一次这个实验。
+Imagine choosing a different target and running the experiment again.
 
 00:02:16.047 --> 00:02:18.860
-You can put the fixed point almost
-anywhere you like.
+你几乎可以随意指定不动点的位置。
+You can put the fixed point almost anywhere you like.
 
 00:02:19.271 --> 00:02:21.572
+其实，连边界上的点也可以选。
 In fact, you can put it right on the rim.
 
 00:02:21.984 --> 00:02:26.331
-The segment from any point of the disk to
-a boundary point still lies inside
+圆盘内任一点到边界点的整条线段，仍在闭圆盘内。
+The segment from any point of the disk to a boundary point still lies inside
 
-00:02:26.345 --> 00:02:30.578
-the closed disk. That little word closed
-lets us keep the boundary in the
-
-00:02:30.592 --> 00:02:31.075
-picture.
+00:02:26.345 --> 00:02:31.075
+这里的“闭”字，提醒我们把边界也算上。
+the closed disk. That little word closed lets us keep the boundary in the picture.
 
 00:02:32.233 --> 00:02:33.625
+给目标点起个名字。
 Let's give the target a name.
 
 00:02:34.044 --> 00:02:38.206
-Call it A. The midpoint rule sends X to
-the average of X and A.
+记它为 a。中点映射把 x 映到 x 和 a 的平均值。
+Call it A. The midpoint rule sends X to the average of X and A.
 
 00:02:38.632 --> 00:02:42.808
-Keep the original disk faintly visible and
-follow the images of the points
+让原圆盘的轮廓隐约可见，看看边界上的点映到哪里。
+Keep the original disk faintly visible and follow the images of the points
 
 00:02:42.822 --> 00:02:45.550
+它们的像组成一个更小的圆周。
 on its rim. They trace a smaller circle.
 
 00:02:45.962 --> 00:02:49.044
-The whole image is a disk of half the
-original radius,
+整个圆盘的像是个半径减半的圆盘，
+The whole image is a disk of half the original radius,
 
 00:02:49.172 --> 00:02:50.720
+圆心向 a 移了半程。
 with its center halfway to A.
 
 00:02:51.217 --> 00:02:54.683
-Large parts of the original disk receive
-no points at all.
+原圆盘有大片区域，没有任何点映到那里。
+Large parts of the original disk receive no points at all.
 
 00:02:55.095 --> 00:02:59.030
-This is an important distinction when you
-read the words maps the disk into
+所以，读到“把圆盘映入自身”时，要分清一件事。
+This is an important distinction when you read the words maps the disk into
 
 00:02:59.044 --> 00:03:02.268
-itself. Every destination must lie in the
-disk.
+每个终点都必须落在圆盘里，
+itself. Every destination must lie in the disk.
 
 00:03:02.680 --> 00:03:06.033
-We don't require every possible
-destination to be used.
+但不要求圆盘里的每个点都充当终点。
+We don't require every possible destination to be used.
 
 00:03:07.167 --> 00:03:09.510
+我们见过圆盘上的两个不同映射，
 We've seen two different maps of the disk,
 
 00:03:09.766 --> 00:03:11.712
+它们都恰有一个不动点。
 each with exactly one fixed point.
 
 00:03:12.131 --> 00:03:15.114
-Before you put the word exactly into a
-conjecture,
+先别急着把“恰有”写进猜想里。
+Before you put the word exactly into a conjecture,
 
 00:03:15.469 --> 00:03:17.628
+试试最简单的规则。
 try the simplest possible instruction.
 
 00:03:18.040 --> 00:03:19.588
+让每个点都留在原地。
 Leave every point where it is.
 
 00:03:20.000 --> 00:03:21.364
+这就是恒等映射。
 That's the identity map.
 
 00:03:21.776 --> 00:03:24.361
-The whole disk is now made of fixed
-points.
+现在，圆盘上处处都是不动点。
+The whole disk is now made of fixed points.
 
 00:03:24.773 --> 00:03:27.188
-There's a useful way to compare these
-pictures.
+有个办法很适合比较这些图。
+There's a useful way to compare these pictures.
 
 00:03:27.600 --> 00:03:30.696
-At each starting point draw an arrow to
-its destination.
+从每个起点画一个箭头，指向它的终点。
+At each starting point draw an arrow to its destination.
 
 00:03:31.108 --> 00:03:34.034
-For the identity, every arrow has length
-zero.
+对恒等映射，每个箭头的长度都是零。
+For the identity, every arrow has length zero.
 
 00:03:34.446 --> 00:03:37.600
-For the midpoint map, just one arrow has
-length zero.
+对中点映射，只有一个箭头的长度为零。
+For the midpoint map, just one arrow has length zero.
 
 00:03:38.012 --> 00:03:40.156
-These are displacement arrows in the
-plane.
+这些箭头表示平面上的位移，
+These are displacement arrows in the plane.
 
 00:03:40.568 --> 00:03:43.168
-They record the result of applying the map
-once.
+记录的是应用一次映射的结果。
+They record the result of applying the map once.
 
 00:03:44.300 --> 00:03:45.820
+精彩之处来了。
 Here's the remarkable part.
 
 00:03:46.239 --> 00:03:49.605
-Take any continuous map of the closed disk
-into itself.
+任取一个从闭圆盘到自身的连续映射。
+Take any continuous map of the closed disk into itself.
 
 00:03:50.017 --> 00:03:54.193
-Somewhere in that disk, at least one point
-must land exactly where it
+在这个圆盘里，至少有一个点恰好映到它自己。
+Somewhere in that disk, at least one point must land exactly where it
 
 00:03:54.207 --> 00:03:57.233
-started. This is the Brouwer fixed point
-theorem.
+这就是布劳威尔不动点定理。
+started. This is the Brouwer fixed point theorem.
 
 00:03:57.645 --> 00:04:01.992
-It works in every dimension, with the
-closed unit ball in place of our disk.
+把圆盘换成闭单位球，定理在任意维数都成立。
+It works in every dimension, with the closed unit ball in place of our disk.
 
 00:04:02.403 --> 00:04:05.046
-In one dimension that ball is a closed
-interval.
+在一维，这个球就是一个闭区间。
+In one dimension that ball is a closed interval.
 
 00:04:05.457 --> 00:04:09.122
-In three dimensions it's the solid ball,
-including its surface.
+在三维，它是包含球面的实心球。
+In three dimensions it's the solid ball, including its surface.
 
 00:04:09.534 --> 00:04:13.114
-The theorem gives you the existence of a
-fixed point before you know the
+定理已经保证不动点存在，哪怕你还不知道
+The theorem gives you the existence of a fixed point before you know the
 
 00:04:13.128 --> 00:04:14.435
+映射的公式。
 formula for the map.
 
 00:04:14.847 --> 00:04:18.881
-Finding its location can be a very
-different mathematical problem.
+要找出它的位置，可能就是另一个数学难题了。
+Finding its location can be a very different mathematical problem.
 
 00:04:20.033 --> 00:04:22.562
-What work is continuity doing in that
-statement?
+这里的连续性起了什么作用？
+What work is continuity doing in that statement?
 
 00:04:22.980 --> 00:04:27.185
-Return to our midpoint rule and slide your
-starting point slowly across the
+回到中点映射，让起点在圆盘上慢慢滑动。
+Return to our midpoint rule and slide your starting point slowly across the
 
 00:04:27.199 --> 00:04:30.850
-disk. Its destination moves smoothly along
-with it.
+它的终点也跟着平滑移动。
+disk. Its destination moves smoothly along with it.
 
 00:04:31.262 --> 00:04:35.367
-Now imagine a controller who sends every
-point to one chosen target,
+现在，设想有人把所有点都送到同一个目标点，
+Now imagine a controller who sends every point to one chosen target,
 
 00:04:35.694 --> 00:04:37.015
+只有一个例外。
 with a single exception.
 
 00:04:37.426 --> 00:04:39.841
-The target itself gets sent somewhere
-else.
+目标点本身被送到别处。
+The target itself gets sent somewhere else.
 
 00:04:40.253 --> 00:04:42.313
+这条规则下，没有点留在原地。
 No point stays put under that rule.
 
 00:04:42.725 --> 00:04:46.020
-But watch what happens as the starting
-point approaches the target.
+不过，看看起点逼近目标点时会发生什么。
+But watch what happens as the starting point approaches the target.
 
 00:04:46.432 --> 00:04:50.054
-The destination sits absolutely still
-until the last instant,
+终点始终一动不动，直到最后一刻，
+The destination sits absolutely still until the last instant,
 
 00:04:50.395 --> 00:04:54.827
-when it jumps. That single exception is
-enough to destroy continuity,
+它突然跳开了。仅这一个例外就破坏了连续性，
+when it jumps. That single exception is enough to destroy continuity,
 
 00:04:55.239 --> 00:04:57.512
+所以新规则不满足定理的条件。
 so the new rule falls outside the theorem.
 
 00:04:58.667 --> 00:05:00.925
+再来设计一个映射。
 Let's give ourselves a new design problem.
 
 00:05:01.344 --> 00:05:05.733
-This time we want a map from the entire
-closed disk to its boundary circle.
+这次，要把整个闭圆盘映到它的边界圆周上。
+This time we want a map from the entire closed disk to its boundary circle.
 
 00:05:06.145 --> 00:05:07.821
+对边界有一个要求。
 There's one condition on the rim.
 
 00:05:08.233 --> 00:05:11.273
-Every boundary point must stay exactly
-where it is.
+边界上的每个点都必须留在原地。
+Every boundary point must stay exactly where it is.
 
 00:05:11.685 --> 00:05:15.563
-In the interior, you're free to choose any
-destination on the circle,
+至于内部的点，你可以在圆周上任选终点，
+In the interior, you're free to choose any destination on the circle,
 
 00:05:15.889 --> 00:05:18.688
-as long as your choices fit together
-continuously.
+只要这些选择合起来构成连续映射。
+as long as your choices fit together continuously.
 
 00:05:19.100 --> 00:05:22.281
-A map like this would be called a
-retraction onto the boundary.
+这就叫作从圆盘到边界的收缩映射。
+A map like this would be called a retraction onto the boundary.
 
 00:05:22.693 --> 00:05:24.540
+它会有很多不动点。
 It would have plenty of fixed points.
 
 00:05:24.952 --> 00:05:27.438
-Every single point on the rim would be
-fixed.
+边界上的每个点都是不动点。
+Every single point on the rim would be fixed.
 
 00:05:27.850 --> 00:05:29.867
+所以这次的问题大不一样。
 So the question here is quite different.
 
 00:05:30.279 --> 00:05:33.290
-Can we satisfy all those boundary
-instructions at once?
+我们能同时满足边界上的所有要求吗？
+Can we satisfy all those boundary instructions at once?
 
 00:05:34.433 --> 00:05:36.081
+先自己想个办法。
 Take a moment to invent a rule.
 
 00:05:36.500 --> 00:05:38.872
-The most tempting one is to start at the
-center,
+最容易想到的办法是从圆心出发，
+The most tempting one is to start at the center,
 
 00:05:39.213 --> 00:05:43.687
-draw a ray through your chosen point, and
-follow that ray out to the circle.
+过所选的点画一条射线，沿它一直走到圆周。
+draw a ray through your chosen point, and follow that ray out to the circle.
 
 00:05:44.099 --> 00:05:46.102
+对边界上的点，这招很管用。
 On the rim this works beautifully.
 
 00:05:46.514 --> 00:05:50.079
-Each boundary point is already at the end
-of its own radius.
+每个边界点本来就在相应半径的端点上。
+Each boundary point is already at the end of its own radius.
 
 00:05:50.491 --> 00:05:52.920
-Now choose a point just to the right of
-the center.
+在圆心正右方选个很近的点。
+Now choose a point just to the right of the center.
 
 00:05:53.332 --> 00:05:56.017
-Its destination is the eastern edge of the
-disk.
+它的终点在圆盘的最右端。
+Its destination is the eastern edge of the disk.
 
 00:05:56.429 --> 00:05:58.545
+换到圆心正左方，也选个近点。
 Choose a point just to the left instead.
 
 00:05:58.957 --> 00:06:01.088
+它的终点在最左端。
 Its destination is the western edge.
 
 00:06:01.500 --> 00:06:04.710
-Bring those starting points closer and
-closer together.
+让这两个起点越来越近。
+Bring those starting points closer and closer together.
 
 00:06:05.122 --> 00:06:08.006
-Their destinations stay a full diameter
-apart.
+它们的终点始终相隔一整条直径。
+Their destinations stay a full diameter apart.
 
 00:06:09.167 --> 00:06:13.144
-At the center, the radial instruction has
-no direction to follow.
+到了圆心，这条径向规则就没有方向可循了。
+At the center, the radial instruction has no direction to follow.
 
 00:06:13.563 --> 00:06:17.057
-Choosing an arbitrary destination there
-won't repair that jump.
+随便给圆心指定一个终点，也消除不了这个跳跃。
+Choosing an arbitrary destination there won't repair that jump.
 
 00:06:17.469 --> 00:06:19.926
-Now comes the distinction I want you to
-remember.
+这里有个区别，请大家记住。
+Now comes the distinction I want you to remember.
 
 00:06:20.338 --> 00:06:24.429
-We tried one particular construction, and
-we found its weak spot.
+我们尝试了一种构造，发现它在圆心出了问题。
+We tried one particular construction, and we found its weak spot.
 
 00:06:24.841 --> 00:06:27.796
-A cleverer construction might seem worth
-looking for.
+说不定还有更巧妙的构造呢？
+A cleverer construction might seem worth looking for.
 
 00:06:28.208 --> 00:06:32.483
-The no retraction theorem tells us that
-every continuous attempt to meet
+无收缩定理告诉我们，满足这些要求的连续映射
+The no retraction theorem tells us that every continuous attempt to meet
 
 00:06:32.497 --> 00:06:34.131
+根本不存在。
 these requirements must fail.
 
 00:06:34.543 --> 00:06:38.804
-This is the disk version of a result about
-compact smooth manifolds with
+这是一个更一般的定理在圆盘上的特例。
+This is the disk version of a result about compact smooth manifolds with
 
 00:06:38.818 --> 00:06:43.378
-nonempty boundary. Later in the course
-we'll see why this boundary problem
+它适用于边界非空的紧致光滑流形。以后我们会看到，
+nonempty boundary. Later in the course we'll see why this boundary problem
 
 00:06:43.392 --> 00:06:46.674
-and Brouwer's fixed point theorem appear
-side by side.
+这个边界问题为何与布劳威尔不动点定理紧密相连。
+and Brouwer's fixed point theorem appear side by side.
 
 00:06:47.833 --> 00:06:50.845
-Think about the information we needed to
-ask these questions.
+回想一下，提出这些问题需要什么信息？
+Think about the information we needed to ask these questions.
 
 00:06:51.264 --> 00:06:54.786
-For the wind on a sphere, each point
-carried a tangent vector.
+讨论球面上的风时，每个点都配有一个切向量。
+For the wind on a sphere, each point carried a tangent vector.
 
 00:06:55.198 --> 00:06:58.366
-For a motion of the disk, each point had a
-destination.
+讨论圆盘的运动时，每个点都配有一个终点。
+For a motion of the disk, each point had a destination.
 
 00:06:58.778 --> 00:07:02.528
-Let's give each point something even
-simpler, just one real number.
+再简单一点，只给每个点配一个实数。
+Let's give each point something even simpler, just one real number.
 
 00:07:02.940 --> 00:07:06.732
-Picture the disk standing upright and
-measure the height of each point above
+把圆盘竖起来，量出每个点离地面的高度。
+Picture the disk standing upright and measure the height of each point above
 
 00:07:06.746 --> 00:07:11.363
-the floor. A horizontal plane picks out
-all the points at a chosen height.
+用一个水平面，就能找出给定高度上的所有点。
+the floor. A horizontal plane picks out all the points at a chosen height.
 
 00:07:11.775 --> 00:07:14.815
-Now imagine making that same measurement
-on a sphere,
+现在，想象在球面上也这样量高度，
+Now imagine making that same measurement on a sphere,
 
 00:07:15.212 --> 00:07:17.201
-and then on a surface with a hole through
-it.
+再换成一张中间有孔的曲面。
+and then on a surface with a hole through it.
 
 00:07:17.613 --> 00:07:21.491
-As the water rises, how much of the shape
-could you reconstruct just by
+随着水位上升，如果只观察水线的变化，
+As the water rises, how much of the shape could you reconstruct just by
 
 00:07:21.505 --> 00:07:22.783
+能还原多少形状？
 watching the waterline?
